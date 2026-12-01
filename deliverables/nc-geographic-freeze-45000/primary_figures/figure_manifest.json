@@ -1,0 +1,30 @@
+{
+  "research_ready": false,
+  "manifest_sha256": "12b67e92d8a2b20bb2544b6e8d1dcb9f46d132cc5ede5f0c7e8f8f086a754211",
+  "figures": [
+    {
+      "path": "deliverables/nc-geographic-freeze-45000/primary_figures/nc_block_union_2023_trace.png",
+      "sha256": "344af6fc3541fc5ca3c354b31e8412f60d2d2f484cec7d53063da934eca2736a"
+    },
+    {
+      "path": "deliverables/nc-geographic-freeze-45000/primary_figures/nc_block_union_2023_rank.png",
+      "sha256": "6b777f928b10a56f4a5d8f5e50e14a29fef897bf9670c2e7b35fe5865b650cf6"
+    },
+    {
+      "path": "deliverables/nc-geographic-freeze-45000/primary_figures/nc_block_union_2025_trace.png",
+      "sha256": "6759cde7802f7b4d9dc6c807624840f983b2da01ed1c6d7ce3a51da7a4a6cd56"
+    },
+    {
+      "path": "deliverables/nc-geographic-freeze-45000/primary_figures/nc_block_union_2025_rank.png",
+      "sha256": "902e92a67843c9a96ac365e63a8b007fcbb2707bd7b5813595208d0c33c844ae"
+    },
+    {
+      "path": "deliverables/nc-geographic-freeze-45000/primary_figures/nc_block_union_joint_trace.png",
+      "sha256": "2004eac692bf236700a7ce41f8faace7b839f2bf78ab3af44f18c89c312666f1"
+    },
+    {
+      "path": "deliverables/nc-geographic-freeze-45000/primary_figures/nc_block_union_joint_rank.png",
+      "sha256": "bb586bde3454756f57dd644d83fa37907efde14ef03654cf6c4fab53d69a1a8d"
+    }
+  ]
+}

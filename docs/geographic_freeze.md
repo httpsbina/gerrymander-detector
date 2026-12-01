@@ -1,0 +1,10 @@
+# Geographic freeze reproduction
+
+Start from a matched continuation snapshot, the controller's wave manifest, and the archived geographic scores. Keep the active state registry and earlier tag in place while verifying a candidate. Use the pinned research environment and fresh output paths for each run.
+
+1. Run `src/analysis/plot_rebuild_campaign.py` on the snapshot manifest. Run `src/analysis/freeze_baseline.py` on that manifest, its primary audit, and the new trace and rank figures. This checks the primary metrics before packaging.
+2. Run `paper.verify_geographic_freeze` from the geographic research checkout. Supply the simulation source checkout, measurement cache, milestone, wave manifest, and a fresh output directory. The verifier takes cohort names, seeds, and lengths from the manifests. It checks each archived score against the trace, recomputes terminal geographic measurements, and regenerates the audit, windows, and figure.
+3. Run `python -m src.analysis.package_geographic_freeze --help` for the bundle inputs. The packager pins both sides of the checkpoint platform transition, the backup, generated figures and tables, and the previous freeze. It writes a candidate registry beside the build evidence.
+4. Run `python -m paper.export --registry <candidate-registry> --build-dir <fresh-build> --output-dir <fresh-export>`. Verify the exported values against the bundle, the unchanged state entry against its existing freeze, and the previously registered tag against its manifest. Select the candidate only after these checks pass.
+
+For another state, supply its validated, population-preserving measurement cache and a scorer exposing the same archived score schema. The current geographic measurement backend has NC and Texas data adapters. A new backend uses the same verifier interface with that state's manifests and tests. Use the recorded numerical thresholds, save cadence, and warmup for the campaign. Keep numerical freeze eligibility separate from the scientific interpretation of the ensemble and election inputs.

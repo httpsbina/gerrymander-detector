@@ -1,0 +1,899 @@
+{
+  "state": "nc",
+  "steps_per_chain": 45000,
+  "warmup": 500,
+  "checkpoint_spacing": 100,
+  "checkpoint_scores_linked_to_trace": 2700,
+  "terminal_measurements_recomputed": 84,
+  "geographic_diagnostics_and_windows_byte_identical": true,
+  "geographic_trace_pixels_identical": true,
+  "primary_precision": {
+    "cohorts": {
+      "nc_block_union_2023": {
+        "dem_seats": {
+          "mean": 5.334441947565543,
+          "mcse_mean": 0.020344861714426614,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": 5.339565543071161,
+            "second_mean": 5.329318352059925,
+            "second_minus_first": -0.010247191011235834,
+            "first_mcse_mean": {
+              "value": 0.02703380156548568,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.030248881834970733,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "efficiency_gap": {
+          "mean": -0.08590192102190776,
+          "mcse_mean": 0.0014606867988267264,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": -0.08551297233541552,
+            "second_mean": -0.08629086970839996,
+            "second_minus_first": -0.0007778973729844346,
+            "first_mcse_mean": {
+              "value": 0.0019428021825388794,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.002165358283652719,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "cut_edges": {
+          "mean": 731.505468164794,
+          "mcse_mean": 1.0016941452571362,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": 729.6181872659176,
+            "second_mean": 733.3927490636704,
+            "second_minus_first": 3.7745617977527672,
+            "first_mcse_mean": {
+              "value": 1.2628024967270348,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 1.4578983150754314,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_median": {
+          "mean": -0.017446820623789126,
+          "mcse_mean": 0.00027479245998132267,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": -0.01786727402539218,
+            "second_mean": -0.017026367222186072,
+            "second_minus_first": 0.0008409068032061082,
+            "first_mcse_mean": {
+              "value": 0.0003891645489213603,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.00038295765929389786,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        }
+      },
+      "nc_block_union_2025": {
+        "dem_seats": {
+          "mean": 5.296404494382022,
+          "mcse_mean": 0.01933764825073518,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": 5.293602996254681,
+            "second_mean": 5.299205992509363,
+            "second_minus_first": 0.005602996254681969,
+            "first_mcse_mean": {
+              "value": 0.025021288273144756,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.030882340378962862,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "efficiency_gap": {
+          "mean": -0.08871559009829388,
+          "mcse_mean": 0.0014075398729112675,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": -0.08900617290877053,
+            "second_mean": -0.08842500728781721,
+            "second_minus_first": 0.0005811656209533111,
+            "first_mcse_mean": {
+              "value": 0.001801091798535825,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0022751964558818815,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "cut_edges": {
+          "mean": 732.0697303370787,
+          "mcse_mean": 0.9455420681138449,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": 732.3672359550562,
+            "second_mean": 731.7722247191011,
+            "second_minus_first": -0.5950112359550985,
+            "first_mcse_mean": {
+              "value": 1.2749300210443095,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 1.3306928752042237,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_median": {
+          "mean": -0.017631780329182247,
+          "mcse_mean": 0.0002626091932857253,
+          "half_history": {
+            "first_states_per_chain": 22250,
+            "second_states_per_chain": 22250,
+            "first_mean": -0.017760560126881524,
+            "second_mean": -0.017503000531482973,
+            "second_minus_first": 0.00025755959539855086,
+            "first_mcse_mean": {
+              "value": 0.00034466818148929117,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0003901474237566205,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        }
+      }
+    },
+    "comparisons_second_minus_first": [
+      {
+        "cohorts_in_difference_order": [
+          "nc_block_union_2023",
+          "nc_block_union_2025"
+        ],
+        "metrics": {
+          "dem_seats": {
+            "second_minus_first": -0.03803745318352103,
+            "combined_mcse": 0.028068808988774414,
+            "difference_over_combined_mcse": -1.3551502380714973
+          },
+          "efficiency_gap": {
+            "second_minus_first": -0.0028136690763861244,
+            "combined_mcse": 0.002028490674886561,
+            "difference_over_combined_mcse": -1.3870751841358466
+          },
+          "cut_edges": {
+            "second_minus_first": 0.564262172284657,
+            "combined_mcse": 1.3774763022337013,
+            "difference_over_combined_mcse": 0.4096347584126531
+          },
+          "mean_median": {
+            "second_minus_first": -0.00018495970539312082,
+            "combined_mcse": 0.00038009799323433194,
+            "difference_over_combined_mcse": -0.48661058118002853
+          }
+        }
+      }
+    ]
+  },
+  "geographic_precision": {
+    "cohorts": {
+      "nc_block_union_2023": {
+        "silhouette": {
+          "mean": 0.19535583428312905,
+          "mcse_mean": 0.0007752536430528623,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.1954487400660053,
+            "second_mean": 0.1952633451181132,
+            "second_minus_first": -0.00018539494789210353,
+            "first_mcse_mean": {
+              "value": 0.0011915239621466105,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0010545281497566074,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "normalized_rms_radius": {
+          "mean": 0.2908224710519152,
+          "mcse_mean": 0.00044380947840624797,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.28995677032663253,
+            "second_mean": 0.29168428971116533,
+            "second_minus_first": 0.0017275193845328052,
+            "first_mcse_mean": {
+              "value": 0.0006691893665527601,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0005357707202279957,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_polsby_popper": {
+          "mean": 0.1902368289968447,
+          "mcse_mean": 0.00046250450778213077,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.18987904348235388,
+            "second_mean": 0.19059301009198804,
+            "second_minus_first": 0.000713966609634159,
+            "first_mcse_mean": {
+              "value": 0.0006287778000525248,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0006492092396399732,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_distance_km": {
+          "mean": 34.77277034960777,
+          "mcse_mean": 0.058440870459732175,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 34.68268935148436,
+            "second_mean": 34.86244739706694,
+            "second_minus_first": 0.1797580455825738,
+            "first_mcse_mean": {
+              "value": 0.09576428140407052,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.07335985651196723,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "sd_distance_km": {
+          "mean": 26.129103143353618,
+          "mcse_mean": 0.0431379992935926,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 26.034548410051112,
+            "second_mean": 26.22323386439916,
+            "second_minus_first": 0.18868545434804673,
+            "first_mcse_mean": {
+              "value": 0.0630345538094921,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.05575274942513947,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "distance_cv": {
+          "mean": 0.7517104898583881,
+          "mcse_mean": 0.0010369459052989901,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.7508363200307205,
+            "second_mean": 0.7525807396419852,
+            "second_minus_first": 0.0017444196112647026,
+            "first_mcse_mean": {
+              "value": 0.0013645518968371203,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0015344565505042542,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "inverse_distance_cv": {
+          "mean": 1.3324437065701609,
+          "mcse_mean": 0.001847288572291591,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 1.3338234379301657,
+            "second_mean": 1.3310701623462997,
+            "second_minus_first": -0.002753275583865955,
+            "first_mcse_mean": {
+              "value": 0.0024323269102010667,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0027384209205399404,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_district_cv": {
+          "mean": 0.5400903971422916,
+          "mcse_mean": 0.0010068079681702833,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.5408364319952929,
+            "second_mean": 0.5393477077370616,
+            "second_minus_first": -0.001488724258231211,
+            "first_mcse_mean": {
+              "value": 0.0013795703906398678,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0013989064426885457,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "internal_boundary_km": {
+          "mean": 4268.04216285375,
+          "mcse_mean": 7.413937169677066,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 4270.956589977605,
+            "second_mean": 4265.140804909821,
+            "second_minus_first": -5.815785067784418,
+            "first_mcse_mean": {
+              "value": 10.239194867266432,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 10.538584954000646,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "common_cut_edges": {
+          "mean": 732.0419475655431,
+          "mcse_mean": 1.3021549518251725,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 730.7822822822823,
+            "second_mean": 733.2959641255605,
+            "second_minus_first": 2.5136818432782775,
+            "first_mcse_mean": {
+              "value": 1.8716694909831761,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 1.782032421917529,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "density_weighted_boundary": {
+          "mean": 40289.16608680115,
+          "mcse_mean": 72.87678622706818,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 40239.214455552305,
+            "second_mean": 40338.89371970359,
+            "second_minus_first": 99.6792641512875,
+            "first_mcse_mean": {
+              "value": 104.76645774431564,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 100.95941987167896,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "area_normalized_rms_radius": {
+          "mean": 0.30074713103229517,
+          "mcse_mean": 0.0003684937521800514,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.30046419585892936,
+            "second_mean": 0.3010287974380674,
+            "second_minus_first": 0.0005646015791380132,
+            "first_mcse_mean": {
+              "value": 0.0005176702801882545,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0005058880372970329,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "area_weighted_polsby_popper": {
+          "mean": 0.21252512265964968,
+          "mcse_mean": 0.0007309631976184995,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.21237082829655915,
+            "second_mean": 0.21267872511976676,
+            "second_minus_first": 0.00030789682320761513,
+            "first_mcse_mean": {
+              "value": 0.0009812840103399381,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0011125241764359732,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "median_polsby_popper": {
+          "mean": 0.17998906014955246,
+          "mcse_mean": 0.0005482414088502746,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.17949473843265598,
+            "second_mean": 0.1804811651771355,
+            "second_minus_first": 0.0009864267444795183,
+            "first_mcse_mean": {
+              "value": 0.0007361096912603983,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0008035551860277045,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        }
+      },
+      "nc_block_union_2025": {
+        "silhouette": {
+          "mean": 0.19532357527685565,
+          "mcse_mean": 0.000926631990838109,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.19476522139927527,
+            "second_mean": 0.19587942532538855,
+            "second_minus_first": 0.0011142039261132775,
+            "first_mcse_mean": {
+              "value": 0.0014419116700632856,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0011673865079096654,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "normalized_rms_radius": {
+          "mean": 0.2906772428217654,
+          "mcse_mean": 0.0004980122907403051,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.2909992698537289,
+            "second_mean": 0.2903566598572097,
+            "second_minus_first": -0.0006426099965192167,
+            "first_mcse_mean": {
+              "value": 0.0007616242601918364,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0006266754378182329,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_polsby_popper": {
+          "mean": 0.18973928008217703,
+          "mcse_mean": 0.00045166135449133446,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.18977662890282165,
+            "second_mean": 0.18970209874503302,
+            "second_minus_first": -7.453015778863259e-05,
+            "first_mcse_mean": {
+              "value": 0.0006759067233702062,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0005925971424830209,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_distance_km": {
+          "mean": 34.76515287064686,
+          "mcse_mean": 0.06509566017961224,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 34.812539367766774,
+            "second_mean": 34.71797886902972,
+            "second_minus_first": -0.09456049873705297,
+            "first_mcse_mean": {
+              "value": 0.10082733489920898,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.07927380136042589,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "sd_distance_km": {
+          "mean": 26.102390375241978,
+          "mcse_mean": 0.047509016665711536,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 26.120460248290186,
+            "second_mean": 26.08440153301462,
+            "second_minus_first": -0.03605871527556559,
+            "first_mcse_mean": {
+              "value": 0.06857120606586856,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.06543465664079692,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "distance_cv": {
+          "mean": 0.751143176202092,
+          "mcse_mean": 0.0010994520473632731,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.7506624522337031,
+            "second_mean": 0.7516217444576182,
+            "second_minus_first": 0.0009592922239151092,
+            "first_mcse_mean": {
+              "value": 0.001661903572799576,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0015802218482148878,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "inverse_distance_cv": {
+          "mean": 1.3335556880282695,
+          "mcse_mean": 0.0019710184521286667,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 1.3342627205908024,
+            "second_mean": 1.3328518260153448,
+            "second_minus_first": -0.0014108945754576219,
+            "first_mcse_mean": {
+              "value": 0.0029842829684889427,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.002791787982754929,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "mean_district_cv": {
+          "mean": 0.540829142160892,
+          "mcse_mean": 0.001128651886527901,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.5405190207185718,
+            "second_mean": 0.5411378729240984,
+            "second_minus_first": 0.0006188522055265988,
+            "first_mcse_mean": {
+              "value": 0.0017478514192827506,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0013201857944651317,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "internal_boundary_km": {
+          "mean": 4277.32853141232,
+          "mcse_mean": 7.287823733296378,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 4279.995853273601,
+            "second_mean": 4274.67317063562,
+            "second_minus_first": -5.322682637980506,
+            "first_mcse_mean": {
+              "value": 10.544755744335513,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 10.430219169938995,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "common_cut_edges": {
+          "mean": 731.9677902621722,
+          "mcse_mean": 1.4497885934766819,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 732.7417417417417,
+            "second_mean": 731.1973094170404,
+            "second_minus_first": -1.5444323247013472,
+            "first_mcse_mean": {
+              "value": 2.2503966971176705,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 1.7620390699182362,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "density_weighted_boundary": {
+          "mean": 40287.21559051961,
+          "mcse_mean": 81.47690708400819,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 40333.52204774975,
+            "second_mean": 40241.116785564045,
+            "second_minus_first": -92.40526218570449,
+            "first_mcse_mean": {
+              "value": 121.4573447846617,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 97.23403486579483,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "area_normalized_rms_radius": {
+          "mean": 0.3007604088557247,
+          "mcse_mean": 0.00036950041032895157,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.3004523176154184,
+            "second_mean": 0.3010671185209623,
+            "second_minus_first": 0.0006148009055438886,
+            "first_mcse_mean": {
+              "value": 0.00046335911359815144,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.000534130682925597,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "area_weighted_polsby_popper": {
+          "mean": 0.21247977205431812,
+          "mcse_mean": 0.0007047977038815529,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.21246142788003877,
+            "second_mean": 0.2124980339677263,
+            "second_minus_first": 3.6606087687518496e-05,
+            "first_mcse_mean": {
+              "value": 0.0009808663384789863,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0010112441418916806,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        },
+        "median_polsby_popper": {
+          "mean": 0.17965702153238686,
+          "mcse_mean": 0.0005403791482369082,
+          "half_history": {
+            "first_states_per_chain": 222,
+            "second_states_per_chain": 223,
+            "first_mean": 0.17978542323244145,
+            "second_mean": 0.17952919562470915,
+            "second_minus_first": -0.0002562276077323067,
+            "first_mcse_mean": {
+              "value": 0.0008097718502263058,
+              "status": "finite",
+              "warnings": []
+            },
+            "second_mcse_mean": {
+              "value": 0.0007106578362667177,
+              "status": "finite",
+              "warnings": []
+            }
+          }
+        }
+      }
+    },
+    "comparisons_second_minus_first": [
+      {
+        "cohorts_in_difference_order": [
+          "nc_block_union_2023",
+          "nc_block_union_2025"
+        ],
+        "metrics": {
+          "silhouette": {
+            "second_minus_first": -3.2259006273405166e-05,
+            "combined_mcse": 0.0012081659892214033,
+            "difference_over_combined_mcse": -0.02670080647957515
+          },
+          "normalized_rms_radius": {
+            "second_minus_first": -0.00014522823014984088,
+            "combined_mcse": 0.000667070532141566,
+            "difference_over_combined_mcse": -0.21771045661933164
+          },
+          "mean_polsby_popper": {
+            "second_minus_first": -0.0004975489146676615,
+            "combined_mcse": 0.0006464583504447428,
+            "difference_over_combined_mcse": -0.769653473151617
+          },
+          "mean_distance_km": {
+            "second_minus_first": -0.007617478960909807,
+            "combined_mcse": 0.08748017097783219,
+            "difference_over_combined_mcse": -0.08707663549080288
+          },
+          "sd_distance_km": {
+            "second_minus_first": -0.026712768111639917,
+            "combined_mcse": 0.06417159533311333,
+            "difference_over_combined_mcse": -0.4162709057328952
+          },
+          "distance_cv": {
+            "second_minus_first": -0.0005673136562960313,
+            "combined_mcse": 0.0015113079153394372,
+            "difference_over_combined_mcse": -0.37537926622227313
+          },
+          "inverse_distance_cv": {
+            "second_minus_first": 0.0011119814581086462,
+            "combined_mcse": 0.0027013679512333725,
+            "difference_over_combined_mcse": 0.41163642946194917
+          },
+          "mean_district_cv": {
+            "second_minus_first": 0.0007387450186003841,
+            "combined_mcse": 0.0015124540871491485,
+            "difference_over_combined_mcse": 0.48844128550894245
+          },
+          "internal_boundary_km": {
+            "second_minus_first": 9.286368558570757,
+            "combined_mcse": 10.396097302522573,
+            "difference_over_combined_mcse": 0.8932552561159134
+          },
+          "common_cut_edges": {
+            "second_minus_first": -0.07415730337083914,
+            "combined_mcse": 1.9487161117869152,
+            "difference_over_combined_mcse": -0.03805444154861484
+          },
+          "density_weighted_boundary": {
+            "second_minus_first": -1.9504962815408362,
+            "combined_mcse": 109.31382510351514,
+            "difference_over_combined_mcse": -0.017843088737346868
+          },
+          "area_normalized_rms_radius": {
+            "second_minus_first": 1.3277823429524993e-05,
+            "combined_mcse": 0.0005218411622601236,
+            "difference_over_combined_mcse": 0.025444185682896282
+          },
+          "area_weighted_polsby_popper": {
+            "second_minus_first": -4.535060533156221e-05,
+            "combined_mcse": 0.0010154048452067632,
+            "difference_over_combined_mcse": -0.044662585121235686
+          },
+          "median_polsby_popper": {
+            "second_minus_first": -0.0003320386171656031,
+            "combined_mcse": 0.0007697910536160967,
+            "difference_over_combined_mcse": -0.43133603021995426
+          }
+        }
+      }
+    ]
+  },
+  "input_sha256": {
+    "outputs/analysis/geographic_continuation_20261118/production/nc_045000/primary/snapshot/manifest.json": "12b67e92d8a2b20bb2544b6e8d1dcb9f46d132cc5ede5f0c7e8f8f086a754211",
+    "outputs/analysis/geographic_continuation_20261118/production/nc_045000/primary/audit/diagnostics.json": "ec44c61c488fbe73d88cad69fad85022c488bf8dda896cf05088f52dd9317556",
+    "outputs/analysis/geographic_continuation_20261118/production/manifest_000022.json": "e309981af27ee37eedb784fc5c6c5a06745b67f7f0d4152ddae721501f11c50a",
+    "outputs/analysis/geographic_continuation_20261118/production/nc_045000/geography/geographic_scores.csv": "386d043d823a2cdda53f24be3c15c0d49fce685a03c13d29b7379d0695c705cd",
+    "outputs/analysis/geographic_continuation_20261118/production/nc_045000/geography/geographic_diagnostics.json": "3edbe8b9092bc627c8ea9e225d07833ad2cc01ef758d76879735ae0a652fa190"
+  }
+}
