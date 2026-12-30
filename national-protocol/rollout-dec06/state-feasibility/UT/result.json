@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "scope": "post-baseline feasibility",
+    "state": "UT",
+    "weight": 0.75,
+    "bundle": "2119da7c5e40190931825e7d22aa9d17bf50e178b63eb5255a4f3054594cd671",
+    "release": "526fc829dcf669af2c5dcbc7fc4f660547932defff355e6ba549ca6da86b0026",
+    "runner": "7fe7bb0d1cbf4562bb6e58b3b0045a28806d867e981a39012bb62918677b4820"
+  },
+  "retained": 20000,
+  "floor": 0.35177759515345375,
+  "cap": 5,
+  "tiers": {
+    "compactness": {
+      "hits": 10587,
+      "share": 0.52935,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "counties": {
+      "hits": 19975,
+      "share": 0.99875,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

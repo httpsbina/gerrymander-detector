@@ -1,0 +1,18 @@
+{
+  "state": "RI",
+  "district_count": 2,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [
+    {
+      "left": "44009|442201|2|0",
+      "right": "44009|442005|2|0",
+      "evidence": "galilee-ferry-evidence.json"
+    }
+  ],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory"
+}

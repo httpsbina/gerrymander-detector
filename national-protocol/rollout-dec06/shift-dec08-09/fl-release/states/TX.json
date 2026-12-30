@@ -1,0 +1,12 @@
+{
+  "state": "TX",
+  "district_count": 38,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [],
+  "reference_plans": [
+    "PLANC2333",
+    "PLANC2193"
+  ],
+  "population_source": "PL94_171_2020"
+}

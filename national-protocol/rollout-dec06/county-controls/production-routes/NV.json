@@ -1,0 +1,5 @@
+{
+  "release": "surcharge-selection/reference-release",
+  "source": "remaining-seven/inputs",
+  "gate": "remaining-seven/NV-gate.json"
+}

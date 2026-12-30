@@ -1,0 +1,50 @@
+{
+  "manifests": {
+    "pilot-runs/1.0.4/LA/baseline/audits/00010200/manifest.json": "029750f55a53c59bc358fbbc71d75443797e91f4c7337f2330212790ebbe29f9",
+    "pilot-runs/1.0.4/LA/compactness/audits/00015300/manifest.json": "09f4824d80b23d0c12a0163b0d81b46c6650bfd8faaeb19a08d03e492188ad31",
+    "pilot-runs/1.0.4/LA/counties/audits/00015300/manifest.json": "9eb6968ba15c489e99237dd1ff6c6164da3ed0427029db892d6ced05fadbe132"
+  },
+  "bundle_sha256": "546a8a1d3ec836dd57d671c7386689461bb053ab9ad6d9e54876ca9b51896b50",
+  "production_proofs": {
+    "baseline": "1b65b9425e3cee61f669e714179852be2e5cfd04ce579e23179b7f8c9dffa6b8",
+    "compactness": "f6db7a9d1178d987998c781e5d018436c994bfd12b45c4a7ab32551d1b73a789",
+    "counties": "cd065b3079634f600db407400f871270ffcf2f3256ffe5dd5db27b29569c92a0"
+  },
+  "numeric_sha256": "4a3d7704b80cdd3f66c2bb251d8a01182f722c06c878021f3113c473ab899aa1",
+  "script_sha256": "d4af9f401d4170af3c7d72a99336d09d02395cf069f43333fc567cac70dc471f",
+  "results_sha256": "68f357a6969728e682c728b1848f27435148bb771698acb46b349763a3001051",
+  "as_drawn_pp": {
+    "cd120": 0.14248711955333715,
+    "cd119": 0.11147716174751354
+  },
+  "unit_scores": {
+    "cd120": {
+      "pres2024.observed_seats": 1.0,
+      "pres2024.parity_seats": 1.0,
+      "pres2024.majority_threshold_pct": 54.54377025494932,
+      "pres2024.max_gain_1_5pp": 4.0,
+      "pres2020.observed_seats": 1.0,
+      "pres2020.parity_seats": 1.0,
+      "pres2020.majority_threshold_pct": 55.18257016143374,
+      "pres2020.max_gain_1_5pp": 4.0,
+      "mean_distance_km": 58.2863018304713,
+      "normalized_rms_radius": 0.4702525264776025,
+      "population_silhouette": 0.2045511554147817,
+      "mean_polsby_popper": 0.14248711955333795
+    },
+    "cd119": {
+      "pres2024.observed_seats": 2.0,
+      "pres2024.parity_seats": 2.0,
+      "pres2024.majority_threshold_pct": 55.952816867840276,
+      "pres2024.max_gain_1_5pp": 2.0,
+      "pres2020.observed_seats": 2.0,
+      "pres2020.parity_seats": 2.0,
+      "pres2020.majority_threshold_pct": 57.459576721671155,
+      "pres2020.max_gain_1_5pp": 2.0,
+      "mean_distance_km": 75.43009168435337,
+      "normalized_rms_radius": 0.5851744692094983,
+      "population_silhouette": 0.060011158172972916,
+      "mean_polsby_popper": 0.111477161747514
+    }
+  }
+}

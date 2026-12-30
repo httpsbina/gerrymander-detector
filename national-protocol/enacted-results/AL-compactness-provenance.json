@@ -1,0 +1,47 @@
+{
+  "manifests": {
+    "pilot-runs/1.0.4/AL/compactness/audits/00023000/manifest.json": "bc4429dd564c1c9670a7ae08390e5509933cd159d4987fe646daeebce0ae2415"
+  },
+  "bundle_sha256": "38485a8b1fa2dc11848f84921a8fc8058dbada8bb3f9ad6eef2268933d62d35a",
+  "production_proofs": {
+    "matched": "9a02ad738daf1587aa87b1d2e8240a145cbf643085c98eb4ae562b71ab142347",
+    "compactness": "44783d0fe4200578d2bdba95c697efb8494956bb6961ecda234b92854557045d"
+  },
+  "numeric_sha256": "6846e1ae3425f402a6c952ea09152d45b413b2132fff6b40e783bdc79caacaa3",
+  "script_sha256": "4c158dae68306ae15b5b6f79d14452aef1ab1fefa37d04bade415e6eb1bb491a",
+  "results_sha256": "79eb217315cda24be27e2247fbd0bbe1d1515445ef45f73d90bb8d159e4eecc5",
+  "as_drawn_pp": {
+    "Livingston2023": 0.28165297582592597,
+    "Court2023": 0.23519557268049704
+  },
+  "unit_scores": {
+    "Livingston2023": {
+      "pres2024.observed_seats": 1.0,
+      "pres2024.parity_seats": 3.0,
+      "pres2024.majority_threshold_pct": 51.44940767224156,
+      "pres2024.max_gain_1_5pp": 2.0,
+      "pres2020.observed_seats": 1.0,
+      "pres2020.parity_seats": 2.0,
+      "pres2020.majority_threshold_pct": 51.762291483171246,
+      "pres2020.max_gain_1_5pp": 2.0,
+      "mean_distance_km": 54.300110129946326,
+      "normalized_rms_radius": 0.3856035376488642,
+      "population_silhouette": 0.27095523746441164,
+      "mean_polsby_popper": 0.2816529758259247
+    },
+    "Court2023": {
+      "pres2024.observed_seats": 2.0,
+      "pres2024.parity_seats": 3.0,
+      "pres2024.majority_threshold_pct": 53.12103168084349,
+      "pres2024.max_gain_1_5pp": 1.0,
+      "pres2020.observed_seats": 2.0,
+      "pres2020.parity_seats": 2.0,
+      "pres2020.majority_threshold_pct": 54.60357449581298,
+      "pres2020.max_gain_1_5pp": 2.0,
+      "mean_distance_km": 72.11712705878703,
+      "normalized_rms_radius": 0.5119000615733581,
+      "population_silhouette": 0.12379936312931289,
+      "mean_polsby_popper": 0.23519557268049598
+    }
+  }
+}

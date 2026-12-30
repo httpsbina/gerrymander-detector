@@ -1,0 +1,11 @@
+{
+  "state": "NC",
+  "district_count": 14,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [],
+  "reference_plans": [
+    "C2025E",
+    "C2023E"
+  ]
+}

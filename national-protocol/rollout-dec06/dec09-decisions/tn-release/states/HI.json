@@ -1,0 +1,103 @@
+{
+  "state": "HI",
+  "district_count": 2,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [
+    {
+      "left": "15009|BG-150090320001|02|150090320001000",
+      "right": "15009|BG-150090316011|02|150090316011000",
+      "evidence": "component-edges.json edge 1: year-round public ferry"
+    },
+    {
+      "left": "15009|BG-150099900000|02|150099900000001",
+      "right": "15009|BG-150099902000|02|150099902000001",
+      "evidence": "component-edges.json edge 2: same-county island or exclave"
+    },
+    {
+      "left": "15007|BG-150079901000|02|150079901000001",
+      "right": "15007|BG-150079902000|02|150079902000001",
+      "evidence": "component-edges.json edge 3: same-county island or exclave"
+    },
+    {
+      "left": "15007|BG-150079902000|02|150079902000001",
+      "right": "15007|BG-150079903000|02|150079903000001",
+      "evidence": "component-edges.json edge 4: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001014",
+      "right": "15003|BG-150039812001|02|150039812001016",
+      "evidence": "component-edges.json edge 5: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001004",
+      "right": "15003|BG-150039812001|02|150039812001007",
+      "evidence": "component-edges.json edge 6: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001007",
+      "right": "15003|BG-150039812001|02|150039812001024",
+      "evidence": "component-edges.json edge 7: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001016",
+      "right": "15003|BG-150039812001|02|150039812001018",
+      "evidence": "component-edges.json edge 8: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001000",
+      "right": "15003|BG-150039812001|02|150039812001020",
+      "evidence": "component-edges.json edge 9: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001018",
+      "right": "15003|BG-150039812001|02|150039812001020",
+      "evidence": "component-edges.json edge 10: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001014",
+      "right": "15003|BG-150039812001|02|150039812001024",
+      "evidence": "component-edges.json edge 11: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001002",
+      "right": "15003|BG-150039812001|02|150039812001004",
+      "evidence": "component-edges.json edge 12: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039812001|02|150039812001002",
+      "right": "15003|BG-150039900010|02|150039900010001",
+      "evidence": "component-edges.json edge 13: same-county island or exclave"
+    },
+    {
+      "left": "15003|BG-150039900010|01|150039900010013",
+      "right": "15009|BG-150099900000|02|150099900000001",
+      "evidence": "component-edges.json edge 14: shortest remaining component link"
+    },
+    {
+      "left": "15001|BG-150019912000|02|150019912000001",
+      "right": "15009|BG-150099902000|02|150099902000001",
+      "evidence": "component-edges.json edge 15: shortest remaining component link"
+    },
+    {
+      "left": "15003|BG-150039900010|02|150039900010001",
+      "right": "15007|BG-150079901000|02|150079901000001",
+      "evidence": "component-edges.json edge 16: shortest remaining component link"
+    }
+  ],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory",
+  "reference_exceptions": [
+    {
+      "plan": "cd120",
+      "district": "02",
+      "component_hashes": [
+        "3e441dc3e084ee379eada2b150cb06649218942897245c242d72e525f019f67a",
+        "50bb73f95ffb3e6cd4ac45f27c2c7cb2079379dd9edf57df533e807280976286"
+      ]
+    }
+  ]
+}

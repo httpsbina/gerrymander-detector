@@ -1,0 +1,46 @@
+{
+  "manifests": {
+    "pilot-runs/1.0.4/CA/baseline/audits/00885600/manifest.json": "5e3051c3427a8128758ed25bd8aed7ca7a8824d0a1e414a60a37cade6336273a"
+  },
+  "bundle_sha256": "6daf3ac20c0dfb55e0c90863483eaae6224de85fc639faabf787a007ae9786c8",
+  "production_proofs": {
+    "baseline": "b1f8b88859c1af624da449d75ff0ac4c95d89e25217457343fa559362d715750"
+  },
+  "numeric_sha256": "4a3d7704b80cdd3f66c2bb251d8a01182f722c06c878021f3113c473ab899aa1",
+  "script_sha256": "4c158dae68306ae15b5b6f79d14452aef1ab1fefa37d04bade415e6eb1bb491a",
+  "results_sha256": "37bdb54ea082920563de810ad088dc6d1271e0dcb841453f75b634fc0f107128",
+  "as_drawn_pp": {
+    "cd120": 0.18840105903115079,
+    "cd119": 0.20853369510810288
+  },
+  "unit_scores": {
+    "cd120": {
+      "pres2024.observed_seats": 47.0,
+      "pres2024.parity_seats": 21.0,
+      "pres2024.majority_threshold_pct": 52.54049893086724,
+      "pres2024.max_gain_1_5pp": 10.0,
+      "pres2020.observed_seats": 48.0,
+      "pres2020.parity_seats": 20.0,
+      "pres2020.majority_threshold_pct": 51.323760738685365,
+      "pres2020.max_gain_1_5pp": 8.0,
+      "mean_distance_km": 25.13329944909517,
+      "normalized_rms_radius": 0.1420297872786941,
+      "population_silhouette": 0.10570969430610716,
+      "mean_polsby_popper": 0.18840105903115056
+    },
+    "cd119": {
+      "pres2024.observed_seats": 41.0,
+      "pres2024.parity_seats": 27.0,
+      "pres2024.majority_threshold_pct": 49.603632013687694,
+      "pres2024.max_gain_1_5pp": 7.0,
+      "pres2020.observed_seats": 45.0,
+      "pres2020.parity_seats": 28.0,
+      "pres2020.majority_threshold_pct": 49.52602633546208,
+      "pres2020.max_gain_1_5pp": 7.0,
+      "mean_distance_km": 23.775652415701522,
+      "normalized_rms_radius": 0.13535272924213454,
+      "population_silhouette": 0.13591487010337444,
+      "mean_polsby_popper": 0.20853369510810274
+    }
+  }
+}

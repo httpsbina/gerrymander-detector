@@ -1,0 +1,51 @@
+State,Code,Seats,Progress,Baseline,Compactness,County splits,Active workers
+Alabama,AL,7,All six steps complete,"frozen; supplemental paused at 13,200–13,200","AL compactness: frozen, 12/12 statistics passing at 23000","AL counties: frozen, 12/12 statistics passing at 51800",0
+Alaska,AK,1,Single district,N/A,N/A,N/A,0
+Arizona,AZ,9,Baseline started,"AZ baseline: running, 2/12 statistics passing at 4500",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Arkansas,AR,4,Baseline frozen,"AR baseline: frozen, 12/12 statistics passing at 4500",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+California,CA,52,Baseline frozen,"CA baseline: frozen, 12/12 statistics passing at 885600","held outside the RI, NC and AL constrained pilot","held outside the RI, NC and AL constrained pilot",0
+Colorado,CO,8,Baseline started,"CO baseline: running, 3/12 statistics passing at 4500",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Connecticut,CT,5,Queued for baseline,enrolled; baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+Delaware,DE,1,Single district,N/A,N/A,N/A,0
+Florida,FL,28,Awaiting confirmation,"FL baseline: awaiting confirmation, 12/12 statistics passing at 885600",administrative hold pending threshold definition,administrative hold pending threshold definition,8
+Georgia,GA,14,Queued for baseline,enrolled; redraw-priority baseline queued,awaiting post-dispatch feasibility trial,awaiting post-dispatch feasibility trial,0
+Hawaii,HI,2,Baseline frozen,"HI baseline: frozen, 12/12 statistics passing at 3000",awaiting electoral inputs,awaiting electoral inputs,0
+Idaho,ID,2,Baseline frozen,"Idaho at 3000: frozen, 12/12 statistics passing.",enrolled; awaiting dispatch,enrolled; awaiting dispatch,0
+Illinois,IL,17,Queued for baseline,enrolled; baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+Indiana,IN,9,Queued for baseline,enrolled; compact verification pending,administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Iowa,IA,4,Queued for baseline,enrolled; baseline queued under power guard,awaiting post-dispatch feasibility trial,awaiting post-dispatch feasibility trial,0
+Kansas,KS,4,Baseline started,"KS baseline: running, 8/12 statistics passing at 2000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Kentucky,KY,6,Baseline started,"KY baseline: running, 6/12 statistics passing at 3000",electoral inputs pending,electoral inputs pending,0
+Louisiana,LA,6,All six steps complete,"LA baseline: frozen, 12/12 statistics passing at 10200","LA compactness: frozen, 12/12 statistics passing at 15300","LA counties: frozen, 12/12 statistics passing at 15300",0
+Maine,ME,2,Queued for baseline,enrolled; baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+Maryland,MD,8,Queued for baseline,enrolled; baseline queued under power guard,awaiting post-dispatch feasibility trial,awaiting post-dispatch feasibility trial,0
+Massachusetts,MA,9,Baseline started,"MA baseline: running, 2/12 statistics passing at 2000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Michigan,MI,13,Baseline frozen,"MI baseline: frozen, 12/12 statistics passing at 77700",infeasible at surcharge 0.75 (243/20000),"MI counties: running, 11/12 statistics passing at 116600",4
+Minnesota,MN,8,Baseline started,"MN baseline: running, 0/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Mississippi,MS,4,Baseline frozen,"MS baseline: frozen, 12/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Missouri,MO,8,Queued for baseline,enrolled; baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+Montana,MT,2,Baseline frozen,"MT baseline: frozen, 12/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Nebraska,NE,3,Baseline frozen,"NE baseline: frozen, 12/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Nevada,NV,4,Queued for baseline,enrolled; baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+New Hampshire,NH,2,Baseline frozen,"NH baseline: frozen, 12/12 statistics passing at 3000",enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+New Jersey,NJ,12,Baseline started,"NJ baseline: running, 0/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+New Mexico,NM,3,Baseline frozen,"NM baseline: frozen, 12/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+New York,NY,26,Queued for baseline,enrolled; redraw-priority baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+North Carolina,NC,14,All six steps complete,"NC baseline at 51,800: frozen, 12/12 statistics pass. ESS declines: none.","NC compactness: frozen, 12/12 statistics passing at 116600","NC counties: frozen, 12/12 statistics passing at 262400",0
+North Dakota,ND,1,Single district,N/A,N/A,N/A,0
+Ohio,OH,15,Baseline frozen,"OH baseline: frozen, 12/12 statistics passing at 116600",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Oklahoma,OK,5,Baseline started,"OK baseline: running, 10/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Oregon,OR,6,Baseline started,"OR baseline: running, 4/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Pennsylvania,PA,17,Baseline started,"PA baseline: running, 0/12 statistics passing at 4500",infeasible under corrected PA floor,"PA counties: running, 0/12 statistics passing at 4500",0
+Rhode Island,RI,2,All six steps complete,"frozen; supplemental paused at 6,000–6,000","RI compactness: frozen, 12/12 statistics passing at 3000","RI counties: frozen, 12/12 statistics passing at 3000",0
+South Carolina,SC,7,Baseline started,"SC baseline: running, 1/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+South Dakota,SD,1,Single district,N/A,N/A,N/A,0
+Tennessee,TN,9,All six steps complete,"TN baseline: frozen, 12/12 statistics passing at 6800","TN compactness: frozen, 12/12 statistics passing at 23000","TN counties: frozen, 12/12 statistics passing at 15300",0
+Texas,TX,38,Baseline frozen,"TX baseline: frozen, 12/12 statistics passing at 885600","TX compactness: stalled, 9/12 statistics passing at 262400","TX counties: running, 10/12 statistics passing at 393600",8
+Utah,UT,4,All six steps complete,"UT baseline: frozen, 12/12 statistics passing at 4500","UT compactness: frozen, 12/12 statistics passing at 6800","UT counties: frozen, 12/12 statistics passing at 6800",0
+Vermont,VT,1,Single district,N/A,N/A,N/A,0
+Virginia,VA,11,Queued for baseline,enrolled; baseline queued for qualifying adapter,awaiting post-dispatch feasibility trial,awaiting post-dispatch feasibility trial,0
+Washington,WA,10,Baseline started,"WA baseline: running, 1/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+West Virginia,WV,2,Baseline frozen,"WV baseline: frozen, 12/12 statistics passing at 3000",administrative hold pending threshold definition,administrative hold pending threshold definition,0
+Wisconsin,WI,8,Queued for baseline,enrolled; baseline queued,enrolled; awaiting feasibility,enrolled; awaiting feasibility,0
+Wyoming,WY,1,Single district,N/A,N/A,N/A,0

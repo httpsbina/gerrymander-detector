@@ -1,0 +1,35 @@
+{
+  "chain_heads": [
+    "c34725e94f18805c8e10f8412c8e912f884594c3a932da044c81bb861c294ced",
+    "90e985329ad1133f58246300c449452158fe13e83229d2db6d92921703898695",
+    "38b9187f260504ab0cfa73f7f5faf33ed12025036116468afd534339dedd4848",
+    "4354cf5d5081b8e55f51e755d2e94327bc41f1ca4df6d98cf875b6820c931a04",
+    "8d4e0eaeb4a9ad65934161b450b88d2896d606e826727f87259917c9897f5527",
+    "7e3f8a02d34ced5b182361ef39096be6d7273ab74ef8e58db12ab58eb499740a",
+    "3acf1390b2f411ec815bf5ad3c51337eb3ea3adde55ccd40b11fc9e42017a6da",
+    "3d85f41dd885c13ff756e57f864779b1b41a87ed5da9836e23e21b60ca9409b2"
+  ],
+  "diagnostics_sha256": "1de3a1127492c9605d1ebff54e48cbd2c611fa7e4a82cdcdb19773dd42c167fe",
+  "pass_count": 0,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "cd120": 0.000819562243216998
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    11724163475591417942,
+    9564656740602756308,
+    6702486815570047959,
+    7312082000030626163,
+    2010795278938556674,
+    16103510980072123337,
+    101742579014901129,
+    1665921991407804040
+  ],
+  "state": "MI",
+  "status": "running",
+  "steps": 4500,
+  "tier": "counties"
+}

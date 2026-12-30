@@ -1,0 +1,33 @@
+{
+  "chain_heads": [
+    "05e60307f0758e89e7b0d122dacc85f611041d46b1a846a87ba7abb4a72db1f1",
+    "6a97c1c0422e5f278597b7cd41d635e03a0261905a9e6aa16cc010c3a1fb90ff",
+    "bc1b1576d3f11a99c1d397864485ad9b79eb05f27b3a02a6b80a18a4f5de25db",
+    "f8c8bd3a8ea42e9cf5fad0e08a7b353f718dfb793cebe5f7720f3898e5bfb2be",
+    "ad2c6128eb16d5c233f14b606273f156a87a303b3ace379754d3ded78df7efaa",
+    "7f8b019ee88a09f720bc3f4473d074c02c6b39339d52877b051d48f488585c6c",
+    "9dfcef1b9011f2c2e14320c70e05c9825569dafa14f9b9f4c96cca79ba195ad6",
+    "8e146e02179f840eca723394b6822d13262b83175471284b5f669440ad377332"
+  ],
+  "diagnostics_sha256": "e8d435cf0fe9ed64ad2b2280f7d4160f2a24113309451e078fabd453a0a1849b",
+  "pass_count": 0,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "Carter": 1.6919562859651904e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    4777147845587560441,
+    2861946815411031710,
+    15184689567832155723,
+    3268564076203725389,
+    1498431475807929504,
+    4882438785738638657,
+    8037277943020219647,
+    4594385170862197584
+  ],
+  "state": "PA",
+  "status": "running",
+  "steps": 3000,
+  "tier": "counties"
+}

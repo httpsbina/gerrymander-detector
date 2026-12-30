@@ -1,0 +1,34 @@
+{
+  "chain_heads": [
+    "4d843128331846c7ab447ee36a45ead19f8ff8644491f81d22082d3058eea3a7",
+    "e3805387d69fa70acbaaedc6542f40b8ffc541c8adb87cdf319fc6f1333bfe64",
+    "ddeecd68860d9c49d45286bc13eb615ac62ef80cef584c9ab9be459c74317e15",
+    "481525e77f76ec4361462c64e64669abbf28e32805f704f394d178444026acfd",
+    "85c8d9ac77ed27b4840f677e372fdce798a0b0d9daad582686a7ab8677f8291f",
+    "a4e4fa5024981136a7e434a23bfe2fce2f022c6f97b6d8f49a8d2495fc2d05f3",
+    "5f035aea73a088c559f11541cb8869c8a4ab238425533a08ae006806bdb0edd2",
+    "ed0a38e616c81fa7b164d1702aa6a33ba7dbf3b003df21958c53dc049f992b96"
+  ],
+  "diagnostics_sha256": "6235e1a785c11fbb7b562c056bc4c40ccaf1f4c5c10ca3cf5319c5b2c22ece4f",
+  "pass_count": 0,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "C2023E": 7.663284476988608e-07,
+    "C2025E": 7.663284476988608e-07
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    12670473095339109018,
+    15295715671568315972,
+    13828821587128229292,
+    8285997157948315671,
+    11163559468068741318,
+    2984550416333849100,
+    10933215971677372264,
+    11408274004700327165
+  ],
+  "state": "NC",
+  "status": "running",
+  "steps": 2000,
+  "tier": "baseline"
+}

@@ -1,0 +1,34 @@
+{
+  "chain_heads": [
+    "7ebcf48574b9aed1a820c647c136fbe4d59fa7834c33499900a5770f31d8238c",
+    "f943e6441bd52c713c586c339fb241c16ecb27455aeb26cafd9653b500de986d",
+    "48bad135a0afe6a69f9f3fc5f927af4514d15bfcc49ce35d2b8328fda178198c",
+    "d7a5ad6ab097e0e61a4d5acb5b5685626c19d73e89ea351f369cc83f11c78a3f",
+    "0139ff4f1ce8c7b45935040019b1948064f56c27cf529b6f8ff533d9bd86724b",
+    "070f5aedcf49636c894e5a978f870f38048b85939db05c7c1030ed2181850c99",
+    "bac8437c8aa8ae3bfbb19ae98971721095822585584d78f2bb917a2ca4324bac",
+    "da0ff129cd2e5748bddb60f8ca454676cc91df8316043f801f232298383f2564"
+  ],
+  "diagnostics_sha256": "924672bd3c9db855083e2e5ea4b702d129345f8c50458cb1e34c5833f7e558fd",
+  "pass_count": 12,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "Court2023": 1.1942011979293454e-06,
+    "Livingston2023": 1.1942011979293454e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    9569673758467923193,
+    18307265665003224179,
+    2757947131777210574,
+    1813557457760772980,
+    8050892058924413851,
+    17303801451446725999,
+    13335409964131882787,
+    6050826459661253586
+  ],
+  "state": "AL",
+  "status": "frozen",
+  "steps": 10200,
+  "tier": "baseline"
+}

@@ -1,0 +1,12 @@
+{
+  "matched_proposals": 2000,
+  "compared_proposals": 2000,
+  "terminal_rng_equal": true,
+  "native_seconds": 903.8076209160499,
+  "scipy_seconds": 491.67780020902865,
+  "proposal_speedup": 1.8382111629441296,
+  "adopted": true,
+  "native_sha256": "e1f94341688ea951034c722d672bf11cd64308c750ea7779205551bf9c2de7d5",
+  "scipy_sha256": "bc842279eec0c28825350a83423c580cf428d35000571ea94d2066899574cf53",
+  "release_sha256": "4be5e073a68bc650d04cad50830e304b4511b556af57c9578b54b1923bcf3468"
+}

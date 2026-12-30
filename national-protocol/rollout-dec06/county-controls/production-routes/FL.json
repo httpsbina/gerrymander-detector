@@ -1,0 +1,5 @@
+{
+  "release": "shift-dec08-09/fl-release",
+  "source": "shift-dec08-09/production-inputs",
+  "gate": "shift-dec08-09/FL-production-gate.json"
+}

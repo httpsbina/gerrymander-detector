@@ -1,0 +1,33 @@
+{
+  "chain_heads": [
+    "a3b2aa8b429e2ee619c5f57f7e27c24734927eb47f974299df75d4b2d8b26050",
+    "3b8ffc16a2235bb8f3ccc165c02983b9ff34f2b24fc18b9898100b57ee08e89b",
+    "9aa09fc4fbabad5500216d2d0511fdca3b611147a2a1387913226a542ef9f94c",
+    "e4bc251fb9e7756893210962530efa828a14bd8646883ee40a6454088bc016b4",
+    "5f450ceaf3434861a718f896b7a0ea187fc33a898c79df5502225614d07e08f2",
+    "adfaf6877180f21a664ab50e55a107d69c5ab4ee6b84e610b8989f8e86aa1fd2",
+    "045825860152fdbb0b0431cca6f89fdb5077edafbd0a0d0ac83519226dce43b9",
+    "fb6066a560b956c48a679436158206c2398d3b7dd24e9b775f583a7a2709e1ed"
+  ],
+  "diagnostics_sha256": "bd5cf61ace2f6bc0ac4e812dd6add157bb08babfd756fa84cd9c7ce225f7946f",
+  "pass_count": 12,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "RI2022": 0.0011144736686231616
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    2400285458792364021,
+    9175819800703610211,
+    9083851301035682690,
+    14398315301978569133,
+    1237348273122337471,
+    6546857369713494361,
+    8835796294007779672,
+    6382470871112910275
+  ],
+  "state": "RI",
+  "status": "frozen",
+  "steps": 3000,
+  "tier": "counties"
+}

@@ -1,0 +1,200 @@
+{
+  "infeasible": {
+    "PA/compactness": {
+      "hits": 116,
+      "retained": 20000,
+      "weight": 1.0
+    }
+  },
+  "release": "cedff45e3edf4cd1f0f3178a7dae758133d71714eccaf460dc2ee51e176c6f90",
+  "rows": [
+    {
+      "chains": [
+        "fd42603919206024877bcc0eca4438afc3c23fd79a1849b6c19ff8cdcfcf1a94",
+        "39d483d26e04153b03644e9255fccbc88c31b93852b006f35f3549a77a04b37f",
+        "52aa36e1c4f3aa83a808f741e33fff38cdfd55d8f7977d9caa52c86efe6328af",
+        "6cf72f49bd546908b0d820118fc589849d5dd4411f196e8f4185236bd6cc52d4",
+        "c6877c62581faa4710e6c3e8c568479d9035813a3c0f5aec922a498fb4c1e986",
+        "3b9d9316ad16377f9b48b3981aebdd797c3206f40349b994ec485f949231813d",
+        "4f91427a40a45d0363068853d73b1d8ab7806d7c27be404685912526545f1124",
+        "ae43486ba182b861e7d9a38d8e24689ff0a0ac86d8b59854507643f846514e99"
+      ],
+      "compactness": 1822,
+      "counties": 0,
+      "retained": 20000,
+      "state": "NC",
+      "weight": 0.25
+    },
+    {
+      "chains": [
+        "4a6bfc9ed7ff442a34ed990d5321407573510161c6c3c4f42cd8c0ac3b24e972",
+        "48c0a2ccfc1195fe5b6a74257079514b0bda84ea15f869a1cc69c1a90614ee53",
+        "7832b78b8d5e145c7444747638c5b68e4e72fa0974e716f8ea8a483a1f979736",
+        "2d7ecb464d7881b6c52b8e7cdba9b846d9bb249c2fd5ee19ea60c3e44b57b6d7",
+        "bb15cdb1b6197ce99f60b68ff718e4209f2f34a84ec34ef60f30650b96e2292f",
+        "048579609d33a948908ab3beae9958f8632625e8ad56e77aca89b9a74b5aadaa",
+        "d1489feee44f0800f0e328b4199c04915090605aea256144ca5b2a514c3b50fc",
+        "52f39446f52b8db1f192da0ddfea0f283c8fa03dc5bf396e8ee827a02288fb7e"
+      ],
+      "compactness": 218,
+      "counties": 0,
+      "retained": 20000,
+      "state": "AL",
+      "weight": 0.25
+    },
+    {
+      "chains": [
+        "c6589b9abdce3f7609ab8a61814e4d2c947da19d3152295e91ab80df15654269",
+        "57bd21a24738a2589d502ca21aa94fb4535a887199bad772cb2796a0d74dbc69",
+        "c138ab97439deef0d6e7b8ed944a41ccfb2aa6e9f3a438b8a69e26b4882bc186",
+        "98ac4fdc7ea1f1d7e782307441655a7f1d54894d3b90e8a96a14b36eb35423d9",
+        "d29527924e51e201fc64b2cdea18a38fcfddcdd3aa99925148d5fe61f8ad7646",
+        "87cec218f5282c15340e9b076b482beb3648f2e050776877dfe517d540ea2bab",
+        "39b1395d9f73e2e25d2c1161a2f1adb01bd75a579a1fd0901d10689cf41efedb",
+        "29a5ff352dd2a2f090d5a1abf2041bc03a728282f74b79e9a20922255069f515"
+      ],
+      "compactness": 18971,
+      "counties": 1,
+      "retained": 20000,
+      "state": "NC",
+      "weight": 0.5
+    },
+    {
+      "chains": [
+        "155f3856af39d7e142b65aaf914f60b87e3654851da91f4ca7e43a4e6f53e76e",
+        "219e35a1dad28c236dabd7e7021333ed55bdcdeed4ac974884b757b9dc604f66",
+        "26f00a044acaa5afbdc1ac69314dc4a9340596e801dfd9c0d1d54413310e5837",
+        "fdbcead152f1604a13df714d8dc67bf16690eccb870957a67615e6ad1c633144",
+        "ef3bd55984a2276ae45cb80fe1312977cc8c71d1fcf4de35f0cae387a61fc028",
+        "69f07a9c27c1ff996c36a99fbab2c697970c9828065e19c2b54585aee35fd7a2",
+        "ee7faff0202c1e8ea225aeee2acc9424be2165636bd63f47b956896827f045f3",
+        "2b8b0f73b0a9221cad0652c9d9329ca72da786f0e2caae906e82c635765cd7d4"
+      ],
+      "compactness": 11437,
+      "counties": 9,
+      "retained": 20000,
+      "state": "AL",
+      "weight": 0.5
+    },
+    {
+      "chains": [
+        "d5394506bcacbee276d43cfc474afa663ff492ab86fa83d565334e19c1d02ddc",
+        "ee031a97ab75f7bb33f38eae8962caf9e90dba75d021a7d061a56e4eddda12ef",
+        "fcaf064e5682b1739abf01e4e5975f5c6f9b1ea601df809c32e7c747da67ac9e",
+        "63dac0cad5485686d5a7cc78ca0dec8a59df7167602a7140a3c9a92a8460175d",
+        "2254133c84c745a5065f3d0eb990458b4960f488ced161d8a68fec9c0d4d3d53",
+        "2f2663e23a0519fcfd69a66f3a24728bea7dd9f3c715937d89987c6a6f01fb1d",
+        "cb3265d99a76f582183d16e8ebfd22dd13809f01ef1126423edd7546614c031c",
+        "eb044aab4902f371b193835f5fb8618c2d6fc50b6f1b4e6b77f2890044230384"
+      ],
+      "compactness": 19998,
+      "counties": 0,
+      "retained": 20000,
+      "state": "TX",
+      "weight": 0.5
+    },
+    {
+      "chains": [
+        "11ef9d9963362e719e4ba832ad0396a98d9c8c1a8058bab74d4098cd54160a69",
+        "1ef04eccde0ebdb2ef8c2bc4476c1b0dd5210f95c891804facb7d92be2b32933",
+        "1970c7862861261411d6eff3e0f251afad93d8b13d1ff907627173e18b0330c5",
+        "1e0d1465e18cc63d700800864547cc2c183eec3d7ea83a07a6d617b80310a714",
+        "dcdca703241f3eec526b56aa3ea2704bbac564b9e88eb7de2560f3ea5cb034d7",
+        "4c7f4e4e50021c832c0ae40798cdd0134f3dcb53445dcda157dd7cd21c9669d8",
+        "2c1aa14922ac6ae5d975ec26dbb47b0ed99d639fb7b6d9cf6870d728b02d7b5f",
+        "a3262f3645a6662ece1a9344da6d56df863bb08515274d34cef45c28b78ecf5d"
+      ],
+      "compactness": 19982,
+      "counties": 10137,
+      "retained": 20000,
+      "state": "NC",
+      "weight": 0.75
+    },
+    {
+      "chains": [
+        "12be5c4b9d191f8c5426630de3fbc0fe443f50e61c76d4994e6930db4061d8c2",
+        "d66767f5f7bc66a3b06d0434e4e1737debe76bbd18d8d38f998dea8b43a2ee9f",
+        "d4c294324c260d613f6e6c363ed28cbfffdc4a269d9f21404c7a60609c19a63e",
+        "2034d254a5a34717808a8a34ba92ed38dde69a472408ce30fc75d876482aef0c",
+        "696f8d8c3a75db57b81c9b89ce1ed1e383ee869d55cb1b1167b3f9f4c899d880",
+        "fd659ddec7792434689ccee1fc4b4aa1ef59a34561d9f044920616b4461ee3f1",
+        "08c6923e34b61e2879eba8e91209a7f8b089ca9033f8a377e1c7ee72b8f3cfd7",
+        "18f5745db809644aa385230bf8f562a06c244b0451e070b1576dc9ee70d7beaf"
+      ],
+      "compactness": 17454,
+      "counties": 5622,
+      "retained": 20000,
+      "state": "AL",
+      "weight": 0.75
+    },
+    {
+      "chains": [
+        "3dfab0a789bf8a21ce24b02c5d8243f735aef670f96f5a6510d5f3ed7ad73c07",
+        "4c16b84a21f915e4dd6a9ed8dd9b033eb61a92c173fa090d3fcf6881a1591280",
+        "8eedb726e49314faeab52de1cdf36cd60336e3b27edc163a357978a295548b6e",
+        "f58177f83971620286cb256ccd300bf53871062ef01195d89bc94d3c7b6835ba",
+        "10318e3c50a910da4a526743dabecb1a0cd91df3845c2aae4894d6fc5a462769",
+        "e7aa119ad39e5f3310ed23757eb94ab9b7da4145c26ac372e597e2900526bd17",
+        "2fd4f7f1ba502c433fbfd5380d7b3c638ec96637f092ab94399b218c4091f1e0",
+        "4a83015eee2910681df8a35a72e621be3c77d9fd4f04e697ad885a83be98fc4e"
+      ],
+      "compactness": 20000,
+      "counties": 10921,
+      "retained": 20000,
+      "state": "TX",
+      "weight": 0.75
+    },
+    {
+      "chains": [
+        "8b4092fb9d24f5ff7f1b140bb3431d822c0db1ca591ee78dfe6fddde8e7332ea",
+        "6181b0cf37e747c4aa8610d3d269f8ce98092b345f68b7bea98d4e49dcfbd422",
+        "388bc3a154a686eb319a5e3cb9dd0e8a9c4d9fe48a4a5f9421adfc01f86c675f",
+        "d30b7d704f02848641934dbc4eb393a575dc901ac826b4ae9aa98987c8609020",
+        "68687a9a94fc64540cef564a1344e5c4d4f0fa7c5733364ca7dea46be4ca62b4",
+        "175793f52135b34bc30aea033f559b4d84dd44067ab60054f4179e1b8cd81d81",
+        "8265afa70b740b871f367c14921652f94a16d226bf38167e2ca63f34f6a3a969",
+        "696fad2b49125d60b4c70e9b854afbb831ba475ca80c4de1e35073a8a5de3771"
+      ],
+      "compactness": 22,
+      "counties": 1349,
+      "retained": 20000,
+      "state": "PA",
+      "weight": 0.75
+    },
+    {
+      "chains": [
+        "9a2d939161e43771247e73357b7c5c9a2d5421ee3d80b8a0e4ef0cf2d83cf566",
+        "fe41d50b0290448419eac144a211fd685883469bb0bd69f0db89bac33e60dd98",
+        "befb4dfa84ccfc8d7feaa03526b11f2b3f2151ceb3fcee38a887a727d7bf4797",
+        "a82999506991fee98342723976d502c4bee40ea8049f6076c7f4569de988300b",
+        "ebb4b718b9a7d52c3017a14f1f13b3179067d416d21fc421048b468eceef6885",
+        "51b7ec938d7bb98e4d9f2d8d546250df7820990afbe950501090a59538cfba43",
+        "dc738a55cca04d64d271bfa983c42cfadd65d52d76abdda127e61a646d2c58ee",
+        "f09f84a16f37307a2f3c2d97500bb5c98103148d50b9a6a1497d9a2ef19ac000"
+      ],
+      "compactness": 17311,
+      "counties": 10265,
+      "retained": 20000,
+      "state": "AL",
+      "weight": 1.0
+    },
+    {
+      "chains": [
+        "b83840d61e69ece4eb7fa99ed6c4258d6749fc46ccd5a1494100a99fc56656c8",
+        "3617103cf28f68e774f78883893289543c3759528bdad452d55fead1104803b5",
+        "f3600273342468ef26a4928d6cf48ba697c82a95e8d4eb8845d14a1621d02481",
+        "062c5f2e244fd17445ab8ef948a6ba587a7e79e175794f44197da9010af5d55d",
+        "5618c0c4f17a5274a818bce4f786d6faa3fdf9deda805fcdc3742e4116f58f50",
+        "84f27484dcaadf072dc368ced40453fba1471e446102a9682be2468913912fa4",
+        "0e525265a6abe0be9d206024a30bebf7c056aa564205d68394e1ecbcc7f52472",
+        "8176dec69d3b7a3d546ade237e7c2945a735d774bc21f2f7fb83a3f21cfd9210"
+      ],
+      "compactness": 116,
+      "counties": 11262,
+      "retained": 20000,
+      "state": "PA",
+      "weight": 1.0
+    }
+  ],
+  "weight": 0.75
+}

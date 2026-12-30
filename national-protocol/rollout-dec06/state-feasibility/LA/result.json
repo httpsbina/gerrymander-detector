@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "scope": "post-baseline feasibility",
+    "state": "LA",
+    "weight": 0.75,
+    "bundle": "546a8a1d3ec836dd57d671c7386689461bb053ab9ad6d9e54876ca9b51896b50",
+    "release": "526fc829dcf669af2c5dcbc7fc4f660547932defff355e6ba549ca6da86b0026",
+    "runner": "7fe7bb0d1cbf4562bb6e58b3b0045a28806d867e981a39012bb62918677b4820"
+  },
+  "retained": 20000,
+  "floor": 0.11147716174751354,
+  "cap": 16,
+  "tiers": {
+    "compactness": {
+      "hits": 20000,
+      "share": 1.0,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "counties": {
+      "hits": 20000,
+      "share": 1.0,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

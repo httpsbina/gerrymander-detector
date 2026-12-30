@@ -1,0 +1,11 @@
+{
+  "state": "CA",
+  "district_count": 52,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ]
+}

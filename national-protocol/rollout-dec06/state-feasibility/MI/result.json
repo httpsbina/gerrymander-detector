@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "scope": "post-baseline feasibility",
+    "state": "MI",
+    "weight": 0.75,
+    "bundle": "db296b1906219302ee596ca4eda638f2e9dafc55aefb1451738eb6c92f6e45a8",
+    "release": "526fc829dcf669af2c5dcbc7fc4f660547932defff355e6ba549ca6da86b0026",
+    "runner": "7fe7bb0d1cbf4562bb6e58b3b0045a28806d867e981a39012bb62918677b4820"
+  },
+  "retained": 20000,
+  "floor": 0.41128387495684327,
+  "cap": 15,
+  "tiers": {
+    "compactness": {
+      "hits": 243,
+      "share": 0.01215,
+      "status": "infeasible",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "counties": {
+      "hits": 19805,
+      "share": 0.99025,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "state": "NY",
+  "district_count": 26,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [
+    {
+      "left": "36061|000084|10|10|360610001001000",
+      "right": "36061|000015|10|10|360610005000001",
+      "evidence": "shift-dec08-09/NY-harbor-report.json, BTS segment 3078, Ellis Island - Battery Park"
+    },
+    {
+      "left": "36061|000084|10|10|360610001001001",
+      "right": "36061|000084|10|10|360610001001000",
+      "evidence": "shift-dec08-09/NY-harbor-report.json, BTS segment 3080, Statue of Liberty - Ellis Island"
+    },
+    {
+      "left": "36061|000015|10|10|360610005000001",
+      "right": "36061|000084|10|10|360610001001001",
+      "evidence": "shift-dec08-09/NY-harbor-report.json, BTS segment 3082, Battery Park - Statue of Liberty"
+    }
+  ],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory"
+}

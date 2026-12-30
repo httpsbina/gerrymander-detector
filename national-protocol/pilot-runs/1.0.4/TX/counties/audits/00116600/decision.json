@@ -1,0 +1,36 @@
+{
+  "chain_heads": [
+    "9db79389bea000adb316e06102dbc7e923ebee2a1520f0dcba14423f1a9f226d",
+    "05b682e29d7e5398d631d1d698f4d5c25e6f4d577631efa5fc408929ecff10cf",
+    "9a380ac6178b0e548aa18b80fb7f3924f09c978176e35fd4c9e3370680794ec0",
+    "211befb1985e36b36e6dd9e562b0f7e2031abb9273101603bb1fb0126fefcc45",
+    "1be51ee1af38ef95d00bf5de7d841b7fcb4bf72274f823b013ceb038d8ae5959",
+    "3bc3a6f02e7feb03dadc71e0390aafbb5834f32b6ed2140cd4c2993b4e691992",
+    "e68033f054af44776d5aecc75b792291390e70ffc4a2e8eb748bb5e0b9087fc0",
+    "2eb5d6389a4e80fb254bc3afaa134988ab368dc46de97e12e64cf9bc05bfee66"
+  ],
+  "diagnostics_sha256": "c5e1c80df14bb89981879f4a9184c63c1ca2f12d5a64275b935594fc19d64a24",
+  "pass_count": 8,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "PLANC2193": 1.2694924997891377e-06,
+    "PLANC2333": 1.2694924997891377e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    8210361623135585143,
+    15183904048378378625,
+    5119162818778622192,
+    12691152812454910169,
+    4409893277507619651,
+    11458209758478402701,
+    9203719962179203381,
+    16014220838246622405
+  ],
+  "state": "TX",
+  "status": "running",
+  "steps": 116600,
+  "tier": "counties"
+}

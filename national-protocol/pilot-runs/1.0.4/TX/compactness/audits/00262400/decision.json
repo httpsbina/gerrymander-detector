@@ -1,0 +1,66 @@
+{
+  "acceptance_per_chain": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "chain_heads": [
+    "d9243e4b3b2d30e09303fe9dc260c270aeace8f82efc0314078f2b6165a00bbb",
+    "807d200c844fe18521caafc4af8cef370e9903f9e3d1ac6de90be65391349efa",
+    "592233178b528dfdb12f8974486a61e1ef02b09166a3c9f915a40821918a1b03",
+    "4e6a3d6504534bbfe643a558274c45f8d1072cb1341df57e325fe86734359bb0",
+    "1c42ea5f9369a524dadc967c887838b31d858e0077e0b02ab10164e01e82e468",
+    "61f12c9c6023ff628127ed7474697b17d204718e0c29328634ff73fe6ac24c9b",
+    "e17c5dd958f688811b7716f83405201a6026d645bfba0324ac2721da5f141870",
+    "af26f320e9ed8a6791ef86b2e702b6e481e816350f5a614ac61751017a21d8d9"
+  ],
+  "diagnostics_sha256": "3b681f66490d8baf040c4e7e50568897a73b9c083726e2bd10c4ef306656c5bd",
+  "largest_rhat_drop_chain_by_metric": {
+    "mean_distance_km": 6,
+    "normalized_rms_radius": 3,
+    "population_silhouette": 4
+  },
+  "movement_per_chain": [
+    0.80413898434517,
+    0.8090721649484536,
+    0.8060022909507446,
+    0.8039175257731959,
+    0.8061015654830088,
+    0.806922489499809,
+    0.8070790378006872,
+    0.8061588392516228
+  ],
+  "pass_count": 9,
+  "projected_stall_criteria": [
+    [
+      "population_silhouette",
+      "bulk_ess"
+    ]
+  ],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "PLANC2193": 1.2694924997891377e-06,
+    "PLANC2333": 1.2694924997891377e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    6829277584852390440,
+    5596025397825796974,
+    1964228127817002836,
+    13811718271310761700,
+    619502575056870427,
+    3176189169681466988,
+    7754365924101549132,
+    587825400510864822
+  ],
+  "state": "TX",
+  "status": "stalled",
+  "steps": 262400,
+  "tier": "compactness"
+}

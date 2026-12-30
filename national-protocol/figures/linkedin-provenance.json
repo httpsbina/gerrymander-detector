@@ -1,0 +1,58 @@
+{
+  "public_boundaries": [
+    {
+      "url": "https://data.capitol.texas.gov/dataset/b806b39a-4bab-4103-a66a-9c99bcaba490/resource/086a8045-7d52-4758-9d7d-6b57fe1b8de4/download/planc2193.zip",
+      "sha256": "5a84fe6064d47d76a7898bd5a6b924cb791f5f81f69a7394436bef78e9dafb36",
+      "retrieved": "2026-12-08T23:30:57.989577+00:00"
+    },
+    {
+      "url": "https://data.capitol.texas.gov/dataset/748c952b-e926-4f44-8d01-a738884b3ec8/resource/5712ebe1-d777-4d4a-b836-0534e17bca01/download/planc2333.zip",
+      "sha256": "6797d6e39f76224fa0d9a4f4226e8f1a044fbeaa890d706d366dbdd24a2a2099",
+      "retrieved": "2026-12-08T23:30:58.158228+00:00"
+    },
+    {
+      "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_20m.zip",
+      "sha256": "7bc773d83c01b6df69b8aada9c2b5983d97f22f4551947cc5c00b87c663223ef",
+      "retrieved": "2026-12-08T23:30:55.051991+00:00"
+    }
+  ],
+  "analysis_inputs": {
+    "redraw-comparison-20261124/historical/district_tipping_shares.csv": "6abacde2547046a43ed31f94dd7a088218242e388ba8dd4bd543374975147e47",
+    "vote-share-comparison-20261124/results/vote_share_grid.csv": "e90e5b03863dcce15b183e50676951ad01fad048521f6dbfc718780fc1a91fdb",
+    "national-protocol/pilot-runs/1.0.3/NC/baseline/audits/00051800/decision.json": "dda60a6004ab659683dbe08b7896d90027c0a5ec9393d8b97ad5cb7d6aa1f0ea",
+    "national-protocol/READINESS.md": "6056b3c09e783ad0e02ff1f7fa89bace2616f6834c1417382416c40146e92a9e",
+    "national-protocol/status.csv": "195f85e29f4157d8f45491e2c610240b200b0419123b531c64d3c551c0bdade4",
+    "national-protocol/rollout-dec06/county-controls/five-state-geography.json": "d2b3c6f781ba1e1021c672d47bbfcf8e168a83cea49fbdff76d66279b0394176"
+  },
+  "nc_retained_draw_counts": {
+    "6": 195955,
+    "5": 110475,
+    "7": 79801,
+    "4": 18148,
+    "8": 5681,
+    "9": 111,
+    "3": 229
+  },
+  "texas_band": "Pointwise 5th and 95th percentiles, 31,960 pooled saved draws. Proportional vote transfers, fixed two-party turnout.",
+  "readiness": "December 29, 2026 national protocol only. Legacy freezes excluded.",
+  "figures": {
+    "02-texas-votes-and-seats.png": "eab3be573938f3cbddbc7b6ebc8761dde2ea44b6ea881d0fbbb1493b4fa539de",
+    "03-north-carolina-seat-distribution.png": "e43552944cff6be455e8b05bd0d5f0f93588c7dd3c6862af131fe6b6679a2996",
+    "01-texas-district-maps.png": "07475cb7bb6555de08245ca27f58ee1170aa008499c5afddc4d7cfc8fc20dbb4",
+    "held/04-state-readiness.png": "9642ba6b153a308de2a13c845ef65d53b08234932273e9dbd9e16fa99be44a9b"
+  },
+  "texas_window": {
+    "start_pct": 52.56,
+    "end_pct": 54.56,
+    "start_seats": 15,
+    "end_seats": 33
+  },
+  "changed_texas_district_numbers": [
+    9,
+    32,
+    35
+  ],
+  "publication_hold": [
+    "held/04-state-readiness.png"
+  ]
+}

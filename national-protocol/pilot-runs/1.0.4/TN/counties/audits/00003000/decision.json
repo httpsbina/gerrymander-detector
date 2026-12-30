@@ -1,0 +1,36 @@
+{
+  "chain_heads": [
+    "e44a3fcdedf3b6c49a647bfe20f59211ffd684b631801d736db47b41cfe98c8e",
+    "c865d61f6764b69eac848988332c3d62f6f3e3d386880a68c2eebac2741e1bd1",
+    "856fc578a4d5e74dc5f84ed580dbb3599780a9c868be9296bcfeba301c27de47",
+    "29dbd34b8674c93d62e33c3400c474c611f4f4fcb4907e82731eea928db4832c",
+    "368a941ee9eced4817f9e5991792bc35bd7be8238e947bcc00c689aab52deab6",
+    "63181248e7af03d99c9cb14e7ec692e4b14789e734e4210e13a24cfbcb6f3366",
+    "46ce0e8a5f7d5c3cbf31c6fb58f63f93d813a316bb573cb2af340717179d556b",
+    "61bea3ec51ad7a95361b9106f4b67e795268392255deb5449d9c1faca2d55288"
+  ],
+  "diagnostics_sha256": "53183f969638cb9beb2d6ef086d42f1799ec364bcd92bb72bfb1dba2aa851d39",
+  "pass_count": 0,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "cd119": 1.1576016807346434e-06,
+    "cd120": 1.1576016807346434e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    6228514765868489851,
+    14293525309415402387,
+    8937104440502444251,
+    12850123915776531207,
+    10177022102821439702,
+    324432028502001024,
+    6551291500546833929,
+    2515314805038894392
+  ],
+  "state": "TN",
+  "status": "running",
+  "steps": 3000,
+  "tier": "counties"
+}

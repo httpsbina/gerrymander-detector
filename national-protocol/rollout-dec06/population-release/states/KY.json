@@ -1,0 +1,18 @@
+{
+  "state": "KY",
+  "district_count": 6,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [
+    {
+      "left": "21075|00D103|01|210759602001039",
+      "right": "21075|00D103|01|210759602004101",
+      "evidence": "component-edges.json edge 1: same-county island or exclave"
+    }
+  ],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory"
+}

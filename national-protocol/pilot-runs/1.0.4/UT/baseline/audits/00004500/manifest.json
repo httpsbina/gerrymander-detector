@@ -1,0 +1,390 @@
+{
+  "chain_heads": [
+    "5644a089e86da1097d09abfc3e69884d800b0078da70032596fb69257f639da9",
+    "280974496b9d56f30cd75d7eee377229c8304d6b227459f92640a386c3a4cd2b",
+    "7c28f70b3b2a417232cd120ce5e2a127bc571c621bb0e4ecb59bdcbe0d4658ba",
+    "f32c5faf0575544c464684d32cca3c54d0f5ed53b842ed18ba540873dc8e602d",
+    "da87a9c40f326694c69250dd72bc89ae8871e0c09151a31da93a020ab4650750",
+    "66d9e93f8aad48d19465d855551fa4de2c5801bcbe0a412dcfb5031a94258209",
+    "2c15508250e9caa434f102f4577bb0221c1b2787bfd61f31697a685883839d8a",
+    "e4d0b8e483e7cc04967ddfee717bc056ca08c9fb46dd1ba53c6a58beecf720e0"
+  ],
+  "code": {
+    "campaign.py": "9ca809d86a2178ab5d9cbb583495fd1248544e090744e4effa97c675c8986cba",
+    "compact_runtime.py": "6846e1ae3425f402a6c952ea09152d45b413b2132fff6b40e783bdc79caacaa3",
+    "continue_slurm.py": "f701817e6e3b6bf23313fa2364b10189be174260289e8d2b97bfb715704aae6b",
+    "documented_placement.py": "df61fb2d824497980d672b63f759896a13e5d64de907f0eed5d4c5ee45ec298b",
+    "gate_checks.py": "a3231766b5fbece89ece0f71ad94f37152899ba26cf161b69521dff5c7e585a4",
+    "locked_method.py": "87dc05a45ec9cc72e7c9fed33f8d3aa3fbf3143ea3ba759dd64956c81b83af11",
+    "mac_sweep.py": "6140d7f9b55a025fde85845f70d958a130494775a0e8a53fdabfeb6488ce1b9f",
+    "perimeters.py": "23ef645533eaf413f8a65aaef3c3d18a8965d5d38fb502a4d70bbdf3b02f95b0",
+    "protocol.py": "dccece605b09001d9e10d5b02eb0459f0d29f682b6bf3eaffafbec96cb294053",
+    "registration_zero.py": "c7732f6ead9a8156573aa9358449684062d437281bb4a403212145a6e9c1c268",
+    "slurm_plan.py": "e27e0c39d1e871003eea9695e7e52eb3d1b29188c1082ab0dc004dc19d2eb284",
+    "statewide_only.py": "7e9566ef3d35171129cb0ad3325c4fe895334dd7367bb763ba8cf04cde35b49b",
+    "tier_selection.py": "097be9cd4ae66d0e6c03b148826dee124297b955ec941df63708e56bc7ba0af6",
+    "tree_candidate.py": "5e94584fbd8652b5edd2fc05b0f089e08010af0a427f5e6123a0aeab9e24e3e4",
+    "vote_reconciliation.py": "6dff1e361fba858c14eeb70d53600df497efaa346debe95b20ca9bdc8aa4d43a"
+  },
+  "config": {
+    "county_column": "county",
+    "district_count": 4,
+    "manual_edges": [],
+    "population_source": "official_congressional_inventory",
+    "reference_plans": [
+      "@current",
+      "@prior_if_redrawn"
+    ],
+    "state": "UT",
+    "units": "units.gpkg"
+  },
+  "config_sha256": "1a90b09074945e4909487c0269f95e55b7951561a0a92bdc0a3ad6079f987aaa",
+  "confirming_previous_audit_sha256": "190f4e8f12d9a9fe468033467afa0871b84495e6f17396ae94b282f434da6681",
+  "diagnostics": [
+    {
+      "bulk_ess": 5516.411301015043,
+      "bulk_ess_change": 1424.4644284064861,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2024.observed_seats",
+      "pass": true,
+      "rhat": 1.002944174564075,
+      "tail_ess": 5217.097536983406,
+      "tail_ess_change": 1329.3185098734302
+    },
+    {
+      "bulk_ess": 3562.785446699436,
+      "bulk_ess_change": 1353.1428682910314,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2024.parity_seats",
+      "pass": true,
+      "rhat": 1.001752464406058,
+      "tail_ess": 3923.7145833720288,
+      "tail_ess_change": 1571.1633961511948
+    },
+    {
+      "bulk_ess": 3198.3587634590463,
+      "bulk_ess_change": 1007.0291821676333,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2024.majority_threshold_pct",
+      "pass": true,
+      "rhat": 1.002625715351599,
+      "tail_ess": 3831.173713704002,
+      "tail_ess_change": 1520.4993845596591
+    },
+    {
+      "bulk_ess": 7173.521400909711,
+      "bulk_ess_change": 2731.4266414847434,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2024.max_gain_1_5pp",
+      "pass": true,
+      "rhat": 1.000484704796504,
+      "tail_ess": 7162.327244978164,
+      "tail_ess_change": 2632.829872503474
+    },
+    {
+      "bulk_ess": 5685.321623031002,
+      "bulk_ess_change": 1650.7082963895123,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2020.observed_seats",
+      "pass": true,
+      "rhat": 1.002483825011756,
+      "tail_ess": 5232.4111295363855,
+      "tail_ess_change": 1596.6732596389747
+    },
+    {
+      "bulk_ess": 3628.497555363739,
+      "bulk_ess_change": 1396.473027057728,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2020.parity_seats",
+      "pass": true,
+      "rhat": 1.001996677170807,
+      "tail_ess": 3867.069708199418,
+      "tail_ess_change": 1516.1408786073148
+    },
+    {
+      "bulk_ess": 3345.8423894196453,
+      "bulk_ess_change": 1040.8992319478825,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2020.majority_threshold_pct",
+      "pass": true,
+      "rhat": 1.002666191722582,
+      "tail_ess": 3896.096996957071,
+      "tail_ess_change": 1585.0987436470791
+    },
+    {
+      "bulk_ess": 6597.112239734645,
+      "bulk_ess_change": 2516.9242417926625,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "pres2020.max_gain_1_5pp",
+      "pass": true,
+      "rhat": 1.000395772261546,
+      "tail_ess": 6639.121364045699,
+      "tail_ess_change": 2399.6863129077237
+    },
+    {
+      "bulk_ess": 1828.6229414973882,
+      "bulk_ess_change": 700.2979394333661,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "mean_distance_km",
+      "pass": true,
+      "rhat": 1.002911124547496,
+      "tail_ess": 3197.0500149207346,
+      "tail_ess_change": 1429.0303163759968
+    },
+    {
+      "bulk_ess": 1756.2026873819825,
+      "bulk_ess_change": 587.9457798719359,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "normalized_rms_radius",
+      "pass": true,
+      "rhat": 1.003778701229296,
+      "tail_ess": 2235.3628946070735,
+      "tail_ess_change": 897.7014822842739
+    },
+    {
+      "bulk_ess": 2471.4363719069347,
+      "bulk_ess_change": 1108.6217450515244,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "population_silhouette",
+      "pass": true,
+      "rhat": 1.001125159891516,
+      "tail_ess": 4170.285053966049,
+      "tail_ess_change": 1716.3299328684725
+    },
+    {
+      "bulk_ess": 1941.0508164293672,
+      "bulk_ess_change": 814.7762942289839,
+      "classification": "varying",
+      "constant_value": null,
+      "ess_decline": false,
+      "metric": "mean_polsby_popper",
+      "pass": true,
+      "rhat": 1.004581722261007,
+      "tail_ess": 5041.378217794895,
+      "tail_ess_change": 2110.9922306011567
+    }
+  ],
+  "diagnostics_sha256": "7cafdf4465bd45c37f81dd987af054ea805c32ecac5c5a57b57f4e7968776b35",
+  "git_commit": "52207f2e7f8eb9573bdfb6c822287ffd75b4edff",
+  "inputs": {
+    "UT-2024-canvass-extract.csv": "541fe24420fedf00f191b2f04e3651a1cfaf8dfacd63889ef001ebba749c2b07",
+    "UT-2024-canvass-extract.csv.receipt.json": "b2e1d89ee69066727f4649ff7fcd2bbf4fa979738da83182f64e07bf29137e5f",
+    "UT-certified-2020.xlsx": "d858cc0f3efb4df6da2b2f4018f270691fc47d581780a1fa53595b90b59f5d2b",
+    "UT-certified-2020.xlsx.receipt.json": "8a437c9c586ed3397779cd6ccb9a8e05278ba5198918ab0f81cd0778233dbb9f",
+    "UT-county-sources.csv": "c0ee12789599dafce67ee1522423d7300066cc4aab83682907c36c78720d7aa5",
+    "block_units.csv.gz": "4952c94b085e3f169ade8ca51a5868ea0a8eaeed60d71acf1bca16272d4a1939",
+    "block_votes.csv.gz": "2ef7d3f71cd47abe4236ef2cece01580daa1bf941eb45130029fba3cd7b9f61b",
+    "census.csv": "8656fb41f4da32b4afc615fec1273923c0329cae49f1a4184254bc4f82d7b4c6",
+    "components.json": "ca3777d91449dec0e24f21dae13838db63c0d725debdd048f21d83aa5000b260",
+    "controls.json": "c1cfb677591969509695401b2af2e367d50171098056280efdbcac8e07f7f278",
+    "county_returns.csv": "136cea980fec8a4c60ddbd8a1711010649995f5387a74582e2bd71aeced572fe",
+    "fec.json": "204891c354fb935dde8b63afaa1b18a5382031bec5b1e52c65d3a12ca26e9c43",
+    "first-attempt.json": "bcb1462023fc88b45708a4029bc4b2f32409042a6d6272b1f16c2ad24b5f9255",
+    "geography-sources.json": "126914ab7c4cae7a7166441da2fd4a667133e507bb8dfb2419dc527c6ea783aa",
+    "points.gpkg": "a4629291845e859f9a8bc3fde8756e8cba57066cb983cafd80177a8ef11724aa",
+    "precinct-readme.txt": "1c3bb2b68ca28801cdeaa6408e1952f99daa0cbcc45d3c1f730844d290bcb8cc",
+    "resident_blocks.csv.gz": "02e4d15868cb839bf43cd74d46fdf96aeeb180a14ca751c50db0e380c55e6afd",
+    "rook.csv": "95eb990c551f45307c92fd8e887deabb7055bcb73c6e6a6e3b8ccd89e67eb37a",
+    "units.gpkg": "99a7c430c5e71604d6d221f69e5a5ddfe833f3e14ebe17c7edd6b917d165638a",
+    "vest2020-doc.txt": "47aeeff1a821d2d51938663075e44611f2320b85d809e2e2522188b021e286c0"
+  },
+  "pass_count": 12,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "protocol": {
+    "acceptance_rule": "hold infeasible tier proposals",
+    "at_cap": "did not converge unless confirmed",
+    "burn_in": 500,
+    "chains": 8,
+    "compactness_floor": "minimum reference mean Polsby-Popper",
+    "completed_selection_states": {
+      "0.25": [
+        "NC",
+        "AL"
+      ],
+      "0.5": [
+        "NC",
+        "AL",
+        "TX"
+      ],
+      "0.75": [
+        "NC",
+        "AL",
+        "TX",
+        "PA"
+      ],
+      "1.0": [
+        "AL",
+        "PA"
+      ]
+    },
+    "confirmation_checks": 2,
+    "constrained_start": "first retained tier-qualifying draw from each distinct selection chain",
+    "contiguity_completion": "Apply sourced bridge or year-round ferry, then nearest same-county island or exclave fallback, then shortest inter-component unit distance until connected.",
+    "county_allocation": "Candidate-specific proportional scaling within block county; retain fractional votes.",
+    "county_cap": "maximum reference number of split populated counties",
+    "county_tree_weights": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "degenerate_rule": "finite identical values in all retained draws of all chains pass; different chain constants fail",
+    "election_statistics": [
+      "observed_seats",
+      "parity_seats",
+      "majority_threshold_pct",
+      "max_gain_1_5pp"
+    ],
+    "elections": [
+      "pres2024",
+      "pres2020"
+    ],
+    "epsilon": 0.001,
+    "first_check": 2000,
+    "geographic_statistics": [
+      "mean_distance_km",
+      "normalized_rms_radius",
+      "population_silhouette",
+      "mean_polsby_popper"
+    ],
+    "gerrychain": "0.3.2",
+    "growth_ratio": 1.5,
+    "measurement_crs": "Lambert azimuthal equal area centered on state geographic bounds",
+    "minimum_reference_count": 1,
+    "minimum_tier_fraction": 0.05,
+    "node_repeats": 2,
+    "numeric_parent_release": "19ec82e3af6cd9cbe8d3dc9caa4a8cedfa48383b1d43cc31acebd09724bc848a",
+    "plan_interval": 100,
+    "proposal": "GerryChain ReCom",
+    "reference_start_chains": 4,
+    "registration_zero": {
+      "election": "pres2024",
+      "source_sha256": {
+        "conversion": "2494fe02248dcbbeff86caf1009e86c79b6ad9fa781086f6c51d16821d0354de",
+        "registration": "92f4747e1303f7a6726a5602913b3de546a6b6996828895214b470ea460c1ec3",
+        "voters": "08b21f0698afc3e8d40f77a183c08a3386f83591697acd6b133ee6ee0afb12cb"
+      },
+      "state": "CA"
+    },
+    "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+    "seed_base": 20261217,
+    "selection_states": [
+      "NC",
+      "AL",
+      "TX",
+      "PA"
+    ],
+    "selection_steps": 3000,
+    "silhouette_seed": 20261109,
+    "silhouette_size": 2048,
+    "stall_min_steps": 50000,
+    "stall_projection_checks": 2,
+    "start_attempt_limit": 100,
+    "statewide_only": "Separate officially documented statewide-only ballots from county controls. Use candidate-specific statewide raw block shares. Record whether the block source already includes these ballots.",
+    "step_cap": 1000000,
+    "swing_model": "proportional vote switching",
+    "swing_range_percent": [
+      40,
+      60
+    ],
+    "swing_window_pp": 1.5,
+    "tail_probabilities": [
+      0.05,
+      0.95
+    ],
+    "thresholds": {
+      "bulk_ess_min": 800,
+      "rhat_lt": 1.01,
+      "tail_ess_min": 800
+    },
+    "tie_rule": "strict Democratic lead",
+    "tiers": [
+      "baseline",
+      "compactness",
+      "counties"
+    ],
+    "trace_interval": 1,
+    "version": "1.0.4",
+    "vote_gate": {
+      "absolute_votes": 1e-06,
+      "county_fraction": 0.01,
+      "county_votes": 100,
+      "state_fraction": 0.001
+    }
+  },
+  "protocol_sha256": "28ebaa0b6689ebf5af642a134807f1767a42e1ec442f217d3100bc98484d4e66",
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "reference_population_deviation": {
+    "cd119": 0.0,
+    "cd120": 0.0
+  },
+  "release_sha256": "526fc829dcf669af2c5dcbc7fc4f660547932defff355e6ba549ca6da86b0026",
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    4303206269749759252,
+    2859825696994707184,
+    13315940665509066113,
+    11050140974701584888,
+    4928750588381923284,
+    14007610134873937467,
+    18091430934877988151,
+    10775803796230776316
+  ],
+  "state": "UT",
+  "status": "frozen",
+  "steps": 4500,
+  "tier": "baseline",
+  "versions": {
+    "arviz": "0.17.1",
+    "certifi": "2026.10.23",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "geopandas": "1.1.2",
+    "gerrychain": "0.3.2",
+    "h5netcdf": "1.8.2",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.9.4",
+    "networkx": "3.4.2",
+    "numpy": "1.26.4",
+    "packaging": "26.3",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0",
+    "pyogrio": "0.10.0",
+    "pyparsing": "3.3.3",
+    "pyproj": "3.6.1",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scipy": "1.12.0",
+    "setuptools": "84.2.1",
+    "shapely": "2.0.7",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "xarray": "2026.9.0",
+    "xarray-einstats": "0.9.1"
+  }
+}

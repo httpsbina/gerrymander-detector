@@ -1,0 +1,5 @@
+{
+  "release": "dec09-decisions/tn-release",
+  "source": "county-controls/bundles",
+  "gate": "dec09-decisions/TN-gate.json"
+}

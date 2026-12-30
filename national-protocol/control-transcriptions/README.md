@@ -1,0 +1,3 @@
+Alabama county presidential controls come from the State Canvassing Board. The 2020 table is on PDF pages 3–4. The 2024 table is on PDF pages 5–6. The 2020 extract uses county FIPS from the 2020 Census crosswalk. The 2024 extract is a visual transcription keyed by printed county name. Both extracts cover 67 counties. Their four column sums reproduce the FEC statewide controls exactly.
+
+[2020 certified canvass](https://www.sos.alabama.gov/sites/default/files/election-2020/Final%20Canvass%20of%20Results-Merged.pdf) · [2024 certified canvass](https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf)

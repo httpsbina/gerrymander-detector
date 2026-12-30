@@ -1,0 +1,30 @@
+{
+  "order": [
+    "prior",
+    "current"
+  ],
+  "sha256": {
+    "rollout-dec06/state-capacity/AL/bundle/manifest.json": "38485a8b1fa2dc11848f84921a8fc8058dbada8bb3f9ad6eef2268933d62d35a",
+    "states/AL.json": "1ee162ea8ee2f8d29a3d47e80c2386bff34612475760ee5ec1acb8d93b1cc0c6",
+    "rollout-dec06/state-capacity/NC/bundle/manifest.json": "6ba5cb7eb365892eb220a7de4b0fb557958f035a17522a90e83dafaa97de3cfe",
+    "states/NC.json": "8b6cb76e9dab38f3298a4fe1bf51bc74a10efbdd43468020aaeae95068f3d788",
+    "rollout-dec06/county-controls/mmap-bundles/CA/bundle/manifest.json": "6daf3ac20c0dfb55e0c90863483eaae6224de85fc639faabf787a007ae9786c8",
+    "states/CA.json": "ab66ed395d3d8a1decc43ba59d69c11ba51cef108b05396ce26892c07e08135e",
+    "rollout-dec06/county-controls/mmap-bundles/TX/bundle/manifest.json": "24bf8452b163d587ccd4f02d7ae55e53ca2ffdddaa54d049088c74da31030d41",
+    "states/TX.json": "37a15d982ed816a08f97056ec17346a8ce0dddae1755f72bc397a4bcebb104bb",
+    "rollout-dec06/county-controls/mmap-bundles/LA/bundle/manifest.json": "546a8a1d3ec836dd57d671c7386689461bb053ab9ad6d9e54876ca9b51896b50",
+    "states/LA.json": "3c9523ca38b563b5c0db885c50566a06f268efc604522120250b7e7c912f908c",
+    "rollout-dec06/county-controls/mmap-bundles/FL/bundle/manifest.json": "f2cfd528b62541a31cee2f256ba87446913a71018f6ddf004fc6e027d8af4c4b",
+    "states/FL.json": "10659378dc6b4afa2cc93544dc4df55de1581b2969058dac0cecdf629db2f493",
+    "rollout-dec06/county-controls/mmap-bundles/OH/bundle/manifest.json": "4d15b6a99e9dfdad1e22991df5799b57af679cf07ff185db8ce24f7043d01c57",
+    "states/OH.json": "3d96a7628390931950fbe894d4d9d8700959125267bc649920f37a6087e661f1",
+    "rollout-dec06/county-controls/mmap-bundles/TN/bundle/manifest.json": "104bb7b0595df87f83cfdd4d76fddb1cc23ffbd82957ee29c411390e439ca69d",
+    "states/TN.json": "c0b8403f2c8191a3f82507dce4b63d63aa8d09f2dd77438758038d561fa54eae",
+    "rollout-dec06/county-controls/mmap-bundles/UT/bundle/manifest.json": "2119da7c5e40190931825e7d22aa9d17bf50e178b63eb5255a4f3054594cd671",
+    "states/UT.json": "1a90b09074945e4909487c0269f95e55b7951561a0a92bdc0a3ad6079f987aaa",
+    "rollout-dec06/new_geometry.py": "8c1cea2907daa4beceea90e5f095bd4c55bf54f0a97e4525630dc259460250ab",
+    "rollout-dec06/AL/current.geojson.receipt.json": "c1e3f4008c0fbada7770de0d9feed0f6362f9dda004fc4d208fe6672b7d1a43e",
+    "rollout-dec06/AL/prior.geojson.receipt.json": "41621d87a83110cca15aa782de97ac3a757f7e516adc286a540c944919cbd3e4",
+    "ncrc-2027/code/reference-order.json": "6909b36b7001f519c11adfb155f5e5db1d211259ac47fa85c8d9d140b9c59e5f"
+  }
+}

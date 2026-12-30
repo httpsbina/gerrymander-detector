@@ -1,0 +1,13 @@
+metric,rhat,bulk_ess,tail_ess,classification,constant_value,pass,bulk_ess_change,tail_ess_change,ess_decline
+pres2024.observed_seats,,,,degenerate,2.0,True,,,False
+pres2024.parity_seats,,,,degenerate,1.0,True,,,False
+pres2024.majority_threshold_pct,1.0015618611781756,2164.604341445487,2057.976237049905,varying,,True,,,False
+pres2024.max_gain_1_5pp,1.0025033653535096,2184.5706900956197,2184.5706900956197,varying,,True,,,False
+pres2020.observed_seats,,,,degenerate,2.0,True,,,False
+pres2020.parity_seats,,,,degenerate,1.0,True,,,False
+pres2020.majority_threshold_pct,1.0024502117514686,2086.080992520695,2005.825473322769,varying,,True,,,False
+pres2020.max_gain_1_5pp,1.0031193713970221,2162.2877737776935,2162.2877737776935,varying,,True,,,False
+mean_distance_km,1.0027334331072655,2276.786427865975,1847.9881833489653,varying,,True,,,False
+normalized_rms_radius,1.002656231650794,2343.6992000960627,2102.149487582497,varying,,True,,,False
+population_silhouette,1.0020502316867572,2210.0987891454415,2020.1316451336613,varying,,True,,,False
+mean_polsby_popper,1.0037615014998933,2289.4233260935716,2159.7627316429307,varying,,True,,,False

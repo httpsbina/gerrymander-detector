@@ -1,0 +1,90 @@
+{
+  "version": "1.0.4",
+  "registration_zero": {"state": "CA", "election": "pres2024", "source_sha256": {"registration": "92f4747e1303f7a6726a5602913b3de546a6b6996828895214b470ea460c1ec3", "voters": "08b21f0698afc3e8d40f77a183c08a3386f83591697acd6b133ee6ee0afb12cb", "conversion": "2494fe02248dcbbeff86caf1009e86c79b6ad9fa781086f6c51d16821d0354de"}},
+  "proposal": "GerryChain ReCom",
+  "gerrychain": "0.3.2",
+  "epsilon": 0.001,
+  "node_repeats": 2,
+  "chains": 8,
+  "burn_in": 500,
+  "seed_base": 20261217,
+  "start_attempt_limit": 100,
+  "elections": [
+    "pres2024",
+    "pres2020"
+  ],
+  "election_statistics": [
+    "observed_seats",
+    "parity_seats",
+    "majority_threshold_pct",
+    "max_gain_1_5pp"
+  ],
+  "geographic_statistics": [
+    "mean_distance_km",
+    "normalized_rms_radius",
+    "population_silhouette",
+    "mean_polsby_popper"
+  ],
+  "thresholds": {
+    "rhat_lt": 1.01,
+    "bulk_ess_min": 800,
+    "tail_ess_min": 800
+  },
+  "tiers": [
+    "baseline",
+    "compactness",
+    "counties"
+  ],
+  "compactness_floor": "minimum reference mean Polsby-Popper",
+  "county_cap": "maximum reference number of split populated counties",
+  "plan_interval": 100,
+  "first_check": 2000,
+  "growth_ratio": 1.5,
+  "step_cap": 1000000,
+  "confirmation_checks": 2,
+  "silhouette_size": 2048,
+  "silhouette_seed": 20261109,
+  "reference_start_chains": 4,
+  "swing_model": "proportional vote switching",
+  "swing_range_percent": [
+    40,
+    60
+  ],
+  "swing_window_pp": 1.5,
+  "tie_rule": "strict Democratic lead",
+  "tail_probabilities": [
+    0.05,
+    0.95
+  ],
+  "measurement_crs": "Lambert azimuthal equal area centered on state geographic bounds",
+  "trace_interval": 1,
+  "acceptance_rule": "hold infeasible tier proposals",
+  "at_cap": "did not converge unless confirmed",
+  "minimum_reference_count": 1,
+  "stall_min_steps": 50000,
+  "stall_projection_checks": 2,
+  "degenerate_rule": "finite identical values in all retained draws of all chains pass; different chain constants fail",
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "county_allocation": "Candidate-specific proportional scaling within block county; retain fractional votes.",
+  "vote_gate": {
+    "state_fraction": 0.001,
+    "county_fraction": 0.01,
+    "county_votes": 100,
+    "absolute_votes": 1e-06
+  },
+  "statewide_only": "Separate officially documented statewide-only ballots from county controls. Use candidate-specific statewide raw block shares. Record whether the block source already includes these ballots.",
+  "county_tree_weights": [
+    0.5,
+    0.75
+  ],
+  "selection_states": [
+    "NC",
+    "AL",
+    "TX",
+    "PA"
+  ],
+  "minimum_joint_fraction": 0.05,
+  "selection_steps": 3000,
+  "constrained_start": "first retained tier-qualifying draw from each distinct selection chain",
+  "numeric_parent_release": "19ec82e3af6cd9cbe8d3dc9caa4a8cedfa48383b1d43cc31acebd09724bc848a"
+}

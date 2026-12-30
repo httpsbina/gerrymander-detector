@@ -1,0 +1,18 @@
+{
+  "version": "1.0.3",
+  "files": {
+    "protocol.json": "eb8d0a0f431ee711530e7ef5717f4ee9971feb46a7aaf6b04f47aba87c787452",
+    "campaign.py": "5b6a5ce415e9c78f1b40de64c4e556c16482b012348dcda27104c1e985b9d0fd",
+    "protocol.py": "f3a5bec07ca7bf7807aea8fff145a7183cec54515436280d4da608c33b83bbf3",
+    "requirements.txt": "1a39523b6d11b2919813d224b1be9993f6512f4e5483384164464ec4b3f1dc85",
+    "array.sh": "32f7e9854e6c08ff3d82c7e51305672972beb5a14c4f8791164cbd83a024866e",
+    "continue_slurm.py": "f701817e6e3b6bf23313fa2364b10189be174260289e8d2b97bfb715704aae6b",
+    "slurm_plan.py": "e27e0c39d1e871003eea9695e7e52eb3d1b29188c1082ab0dc004dc19d2eb284",
+    "perimeters.py": "23ef645533eaf413f8a65aaef3c3d18a8965d5d38fb502a4d70bbdf3b02f95b0",
+    "mac_sweep.py": "6140d7f9b55a025fde85845f70d958a130494775a0e8a53fdabfeb6488ce1b9f",
+    "tree_candidate.py": "5e94584fbd8652b5edd2fc05b0f089e08010af0a427f5e6123a0aeab9e24e3e4",
+    "vote_reconciliation.py": "6dff1e361fba858c14eeb70d53600df497efaa346debe95b20ca9bdc8aa4d43a",
+    "gate_checks.py": "bc20d051829c75d26dba855254567f17d06ab9db847baecd556125f7e15558dc",
+    "statewide_only.py": "7e9566ef3d35171129cb0ad3325c4fe895334dd7367bb763ba8cf04cde35b49b"
+  }
+}

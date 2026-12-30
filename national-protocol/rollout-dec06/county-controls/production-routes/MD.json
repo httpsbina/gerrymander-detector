@@ -1,0 +1,5 @@
+{
+  "release": "population-release",
+  "source": "dec09-decisions/production-inputs",
+  "gate": "dec09-decisions/MD-production-gate.json"
+}

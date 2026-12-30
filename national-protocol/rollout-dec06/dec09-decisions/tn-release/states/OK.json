@@ -1,0 +1,12 @@
+{
+  "state": "OK",
+  "district_count": 5,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory"
+}

@@ -1,0 +1,374 @@
+{
+  "BLADEN_PRECINCT_SORT.txt": {
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2024_11_05/results_precinct_sort/BLADEN_PRECINCT_SORT.txt",
+    "sha256": "8a12639f326a86577f736c1ab686ed4da2299a04ba90670aa6a679875015da2b"
+  },
+  "HALIFAX_PRECINCT_SORT.txt": {
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2024_11_05/results_precinct_sort/HALIFAX_PRECINCT_SORT.txt",
+    "sha256": "b9fc4470d2a0d483af2a4f40b3f98dd1ea879a196f343aeda065b6325a0bb1bd"
+  },
+  "al20.pdf": {
+    "url": "https://www.sos.alabama.gov/sites/default/files/election-2020/Final%20Canvass%20of%20Results-Merged.pdf",
+    "sha256": "2cb5744552cf0574234fa8e731adbe83ccee5ae3421ee4e8e28c35c47a6d7176"
+  },
+  "al24.pdf": {
+    "url": "https://www.sos.alabama.gov/sites/default/files/election-2024/State%20Certification%20of%202024%20General%20Election.pdf",
+    "sha256": "88ec1f92e29aca3a715981f8540fad2351e8dfde8bc252022821ce108efad49d"
+  },
+  "county2020.txt": {
+    "url": "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt",
+    "sha256": "9f6e5f6eb6ac2f5e9a36d5fd01dec77991bddc75118f748a069441a4782970d6"
+  },
+  "nc_precinct_readme.txt": {
+    "url": "https://redistrictingdatahub.org/wp-content/uploads/2025/09/readme_nc_2024_gen_prec.txt",
+    "sha256": "d1dae6e283be1bc124c74b5a774a68cd275117cb0bd900c15abedeb8486d6a2d"
+  },
+  "pa2020.txt": {
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/bulk-data/ElectionReturns_2020_General_PrecinctReturns.txt",
+    "sha256": "e01ab230eeaecf8fd5c090661029494e3e822ee65953f99265d7c409d086da56"
+  },
+  "results_pct_20201103.zip": {
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2020_11_03/results_pct_20201103.zip",
+    "sha256": "b388536c61930d03ed3b0fb8d1dae39a65665969f90eeb6578512de0d96c47c0"
+  },
+  "results_pct_20241105.zip": {
+    "url": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2024_11_05/results_pct_20241105.zip",
+    "sha256": "2fab44e9b12e03c0d88ef832c2e6dc8c569e2b020d64df06a8b551b62bbdb426"
+  },
+  "ri2020_barrington.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/barrington.json",
+    "sha256": "a615247138c845721f34ac386bcfde3dec798be906457160500b940655be9205"
+  },
+  "ri2020_bristol.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/bristol.json",
+    "sha256": "75ec9174cfc52dca1d0ee66e6a1cc4cf08ce6a1eab919c44fab4972d9468752c"
+  },
+  "ri2020_burrillville.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/burrillville.json",
+    "sha256": "6a6a5dd142599551fc9d5006037fa18520f8a93e22bcfbb79a6bb39862ccce86"
+  },
+  "ri2020_central_falls.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/central_falls.json",
+    "sha256": "c1dd72acab0613093898d354529da0c470a371394955d86f7190e8060b835033"
+  },
+  "ri2020_charlestown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/charlestown.json",
+    "sha256": "982cadb40d3b8f438c55e7cdb185a10d799aafecfb149761daa8aeaf9bde720f"
+  },
+  "ri2020_coventry.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/coventry.json",
+    "sha256": "4c0ef906b4a7000f7745d01ac2a1ed11ddad8a9ba52af1a0ee18be2fc6407256"
+  },
+  "ri2020_cranston.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/cranston.json",
+    "sha256": "d9972e396c333a8c3875bcca3e257642b97fb170e16ee36e19726585363b382b"
+  },
+  "ri2020_cumberland.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/cumberland.json",
+    "sha256": "3d3d1343ff96dc7412d41987dd82688b930027c102aad9298fa7abd587050247"
+  },
+  "ri2020_east_greenwich.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/east_greenwich.json",
+    "sha256": "a42359ba90c4621f4293f756cfebd7cb56257e3b5c62914818e56bdf06de5793"
+  },
+  "ri2020_east_providence.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/east_providence.json",
+    "sha256": "a2a6ffdea0f935272035ab2f37d6ff9f67fd35b9e345c0d363ee4201a9762a94"
+  },
+  "ri2020_exeter.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/exeter.json",
+    "sha256": "b4f8c8881a31a62aaed6ee97f8eb2c39ae010f3a3bc2f15baf94cb5d0ac1cbfb"
+  },
+  "ri2020_foster.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/foster.json",
+    "sha256": "3e8278ff85af2678e19e8884545a098be58571f7bb72ef7c34d479cafaa5be1d"
+  },
+  "ri2020_glocester.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/glocester.json",
+    "sha256": "7d4be0cd01ef38d6df25417e3e63a0845d4820191cb5417a7c530bc29078654b"
+  },
+  "ri2020_hopkinton.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/hopkinton.json",
+    "sha256": "a8883803f867a2be059090cae1a6a92d7d4767e00699df8de7f3266946a1c577"
+  },
+  "ri2020_jamestown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/jamestown.json",
+    "sha256": "e94baea0b203f630aa48c211a92d8e02bc3b0335b47b253e6497242526d65066"
+  },
+  "ri2020_johnston.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/johnston.json",
+    "sha256": "8f8df9bc6702d319e52e16ff4b355a0664f41c8958fdddb023fc5950da430abd"
+  },
+  "ri2020_lincoln.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/lincoln.json",
+    "sha256": "b2e5b5b9a9391efa99afe8a16a70283d5ba58592f6081439b1d8d6eb74550edf"
+  },
+  "ri2020_little_compton.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/little_compton.json",
+    "sha256": "337d7944ca40fb6ceadbe2e1b040d6b172fd1e885cd983ecdf404dcd2de3d2b2"
+  },
+  "ri2020_middletown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/middletown.json",
+    "sha256": "7fb81464ce70f80fd5ec5872d71b8e3098bab2b225c40309db4dee0e39aacada"
+  },
+  "ri2020_narragansett.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/narragansett.json",
+    "sha256": "24848718c5099e1ecb128b296422ef667119c628d3928189a421a021faddf380"
+  },
+  "ri2020_new_shoreham.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/new_shoreham.json",
+    "sha256": "c00accc611ee5745a9cf7654f288c60d18d4f2160cd575ac879818f065affc88"
+  },
+  "ri2020_newport.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/newport.json",
+    "sha256": "79ef674b70d58a45bade38b495f0e6606e2b85fe1293aa9e2cc070de5b9641fd"
+  },
+  "ri2020_north_kingstown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/north_kingstown.json",
+    "sha256": "60ebedde03b3aead306328cd5d5c7ee46777048027427b55013d4789df20a517"
+  },
+  "ri2020_north_providence.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/north_providence.json",
+    "sha256": "ce6eaff8bda599d2c2822dd4fb64822d3120894665c3cbbb40c3bf482531378a"
+  },
+  "ri2020_north_smithfield.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/north_smithfield.json",
+    "sha256": "734259031e118b028cbda7536c5071f97431e2948bedd261a3eb27999468d976"
+  },
+  "ri2020_pawtucket.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/pawtucket.json",
+    "sha256": "8f6d77df0c876c4d65958f5bbb959c69bf1b09d3d7b4e4bb029a1f2cbe994777"
+  },
+  "ri2020_portsmouth.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/portsmouth.json",
+    "sha256": "9bff3421452871c4742c4eaf0d7ded950ba8429bd18be26ed4ee58064d9504d3"
+  },
+  "ri2020_providence.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/providence.json",
+    "sha256": "00e8e50009805e5f09093ebe144acaa7ccd18ccb2622e7e6a68216bd45b1cd64"
+  },
+  "ri2020_richmond.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/richmond.json",
+    "sha256": "8e34e31001d622f7e76a2e4985dd2f7c315704bcac2496320fb6c84d14adff60"
+  },
+  "ri2020_scituate.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/scituate.json",
+    "sha256": "18b469d5f234e0c6a8f79fc59c13065c4a9968c09ceb6ba130b330675b712d22"
+  },
+  "ri2020_smithfield.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/smithfield.json",
+    "sha256": "550d7955191877a2feb07a24d1f884a161736b5d0219d4732929991fc313519b"
+  },
+  "ri2020_south_kingstown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/south_kingstown.json",
+    "sha256": "953ea6e9f82a960bd6ab64ecfc8f5e415afd923ae55f3278e80f82403b53a296"
+  },
+  "ri2020_tiverton.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/tiverton.json",
+    "sha256": "1b8fd1c83357b10635582ae8730331e459bc86305e510f63db7f86032bba7abe"
+  },
+  "ri2020_warren.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/warren.json",
+    "sha256": "f5f9cfb0dd364df75f4ed11d1c93b575cb9a9936d72f5f1d8eadcfca953032cc"
+  },
+  "ri2020_warwick.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/warwick.json",
+    "sha256": "fa74c4eb8e1f01fe6829cd339c51deb407cb5b4fbff927507d1acdb4cfcd5152"
+  },
+  "ri2020_west_greenwich.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/west_greenwich.json",
+    "sha256": "6d3b93e1e540ccc00ae099e17fa2e12e6c4d9eddaad8127e9437b45ad4d639b5"
+  },
+  "ri2020_west_warwick.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/west_warwick.json",
+    "sha256": "1b31b9af3fa422b7eacdc28ba8021cf22684ed19f4b3adf22aaedab1f198eb66"
+  },
+  "ri2020_westerly.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/westerly.json",
+    "sha256": "dc021906471af84bedc4cde0cce9708e0e8dcb9e972c4c8313855fcdbd40d596"
+  },
+  "ri2020_woonsocket.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2020/general_election/woonsocket.json",
+    "sha256": "659256a52491814cb714a0ccf2305c2d23f4850469aa90acfac525d9eb2fadbd"
+  },
+  "ri2024_barrington.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/barrington.json",
+    "sha256": "9600c94d1d02ab320a1644fbbd23b2683c34699d5af12a4e1f57e3c8887d2eca"
+  },
+  "ri2024_bristol.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/bristol.json",
+    "sha256": "7e3144f17654de537f92b5bc3e51d814fdb44eb643028cd83b195b306d01aaac"
+  },
+  "ri2024_burrillville.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/burrillville.json",
+    "sha256": "e3fba3a5608a243e60f4346838bbd77f695562dfc8c0200d5fdd0a33c4fe36f8"
+  },
+  "ri2024_central_falls.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/central_falls.json",
+    "sha256": "5fda265d31f1983f4ebe29f1f2ee5bef7b65c1e9c6055b78795a8251cbcf019e"
+  },
+  "ri2024_charlestown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/charlestown.json",
+    "sha256": "acb341b21e7a105e7ce18eb76009753a6e720c4c52dbeafd2c644b58e15befeb"
+  },
+  "ri2024_coventry.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/coventry.json",
+    "sha256": "0df7e7851a6e7cb4963dcdc6f9b4353441fba3c5a6b622940040bfce10df94c1"
+  },
+  "ri2024_cranston.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/cranston.json",
+    "sha256": "8b67cdfbb7bb1b11fda52ae6b1a05abc59d61ccf2dd991df50594d3c392a25ea"
+  },
+  "ri2024_cumberland.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/cumberland.json",
+    "sha256": "6fdbde3beeeb7598fd77fc190535f2d4338dd24c5c98e1a61544280410ec3716"
+  },
+  "ri2024_east_greenwich.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/east_greenwich.json",
+    "sha256": "b47e5aa58232485991d090d2254734b4962004c1b5e1a65b4aa12661276063e2"
+  },
+  "ri2024_east_providence.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/east_providence.json",
+    "sha256": "7ea95201e31a0406c918497905e6e037ca2ac616d5dee22c2d5920c0224287ce"
+  },
+  "ri2024_exeter.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/exeter.json",
+    "sha256": "b1510316612198c7dedf6f695a14a3f54f25785d2c3d99533109e2bc957712e9"
+  },
+  "ri2024_foster.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/foster.json",
+    "sha256": "57113f31aa2870138b9279100c52baa1e93812a438a28fc85add7e724c992d71"
+  },
+  "ri2024_glocester.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/glocester.json",
+    "sha256": "1a582df07f9389872730bd5b9bee1f613bdaa452b71dc1c82c81282180aea2a5"
+  },
+  "ri2024_hopkinton.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/hopkinton.json",
+    "sha256": "f3008141694de7ec848fb59cc25f549f93adf9535a8b88391cbcbc0bde143fd5"
+  },
+  "ri2024_jamestown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/jamestown.json",
+    "sha256": "4b6c396588350b03581928b835b04858fff35c198911238143fe350d0375ae7f"
+  },
+  "ri2024_johnston.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/johnston.json",
+    "sha256": "c5c67bc52faacac08d5249080a0871dc6a52ae28cf4eaa097311f40945bd4791"
+  },
+  "ri2024_lincoln.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/lincoln.json",
+    "sha256": "623b0b72eda8ad3b75f0ca6e91f0e6a7c7a04151f5f163547d0ec52831f8a2c8"
+  },
+  "ri2024_little_compton.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/little_compton.json",
+    "sha256": "d77cb422e57d27b2d3935b332c1c012f5e524d99d8693f7db5c35cc0095aef8d"
+  },
+  "ri2024_middletown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/middletown.json",
+    "sha256": "c41b2f17f89ce8da18ca95520d33d33db421d36db105c81ba720c28c14f21118"
+  },
+  "ri2024_narragansett.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/narragansett.json",
+    "sha256": "77d08003e536ed9c7593980e80e08b1133ad483cb431f355bcf66e0b81afe5e5"
+  },
+  "ri2024_new_shoreham.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/new_shoreham.json",
+    "sha256": "dbdff0fcd0bba9e6703faa6d08479f4c19203dc2ced635b02926eeac9fd6ec60"
+  },
+  "ri2024_newport.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/newport.json",
+    "sha256": "c5ec8c316c022673456bff5f6cf2cd4f5a43b3e905a6ad36b51ec2a9e26f545f"
+  },
+  "ri2024_north_kingstown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/north_kingstown.json",
+    "sha256": "18cda085cc047943f4d493a8a3fa10d50568b7cfd02aabd883f80042f1bb64c9"
+  },
+  "ri2024_north_providence.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/north_providence.json",
+    "sha256": "35209cf02edc44c3b21e02b223ae97e3ad7e485df2f11119a6b6f61e7b1da3ad"
+  },
+  "ri2024_north_smithfield.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/north_smithfield.json",
+    "sha256": "6dc3d6059e08bca87bfb7358b0abe83156f594b0ccc4b8614c0a59aca798985e"
+  },
+  "ri2024_pawtucket.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/pawtucket.json",
+    "sha256": "e1f665098da63955f844746397ae6beea02283082703d0eccf21d78ff88644a5"
+  },
+  "ri2024_portsmouth.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/portsmouth.json",
+    "sha256": "654494ea73abcfc1fa2dd4e0697a4b85b939838b6cb3a45369b50c31f95ea969"
+  },
+  "ri2024_providence.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/providence.json",
+    "sha256": "3b5dc8e600bf2c555c1ea9d5c69f89db3f9a30e4c34654b41e25469c140999da"
+  },
+  "ri2024_richmond.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/richmond.json",
+    "sha256": "39373fc69ee3cdb54942ff726e2c9418dc35e2a3ecbeab5f73329efe068eaccd"
+  },
+  "ri2024_scituate.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/scituate.json",
+    "sha256": "a6a2a09c345ddf3be31ade7d31a5b570e94607ead9d5e3dbcc92a341f9d29b82"
+  },
+  "ri2024_smithfield.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/smithfield.json",
+    "sha256": "2be5dbc155a40e6b5136973159f4eda8f4d1b09e0909c73965384311e50b17b7"
+  },
+  "ri2024_south_kingstown.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/south_kingstown.json",
+    "sha256": "318c65d79c4d88e129d7539a9ad13eed39b836a175fc00dc13143e3fe9e3f100"
+  },
+  "ri2024_tiverton.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/tiverton.json",
+    "sha256": "a240993faf1b7f8fd2ddf2d520ec63c3f4449ff7a6cbc3609b954cce542e249b"
+  },
+  "ri2024_warren.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/warren.json",
+    "sha256": "7d9fbb1fb2b06c7864cae2455296e6745b53523dc1243977d1300b0fabbbbdef"
+  },
+  "ri2024_warwick.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/warwick.json",
+    "sha256": "08d3c85110e829a69e87a8d2fd61bbce837bbcbf4d9756e9e084ae198f218f71"
+  },
+  "ri2024_west_greenwich.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/west_greenwich.json",
+    "sha256": "c1521d8c6e13bb2f1826a24cdf31ab1c7a84d06ee60ba8bbcdb12cbc9e78f4c0"
+  },
+  "ri2024_west_warwick.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/west_warwick.json",
+    "sha256": "18aaa6262779eec59080ca8a6a9a2fd7848cee629e3d8b90de826fc3ea2d2db3"
+  },
+  "ri2024_westerly.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/westerly.json",
+    "sha256": "e781989058f5df5b519f691455fbeda1934a36200a3214b575b5310dd3c08e9c"
+  },
+  "ri2024_woonsocket.json": {
+    "url": "https://rigov.s3.amazonaws.com/election/results/2024/general_election/woonsocket.json",
+    "sha256": "2b90cce2d4657ce2e641dfadc26a42cdee0a7b9ce6e4d5bb3915f8b053b7b267"
+  },
+  "ri_cousub.txt": {
+    "url": "https://www2.census.gov/geo/docs/reference/codes2020/cousub/st44_ri_cousub2020.txt",
+    "sha256": "6e9074ac0e846e5b17682f79753f032cddc22286b956da69b43398192c7cf65a"
+  },
+  "rigen2020l.zip": {
+    "url": "https://www.ri.gov/election/results/2020/general_election/data/rigen2020l.zip",
+    "sha256": "c8ea7721f71e8f0a157798b264d30ddeefab3df5e0b1ce6c12cfc8d98313d785"
+  },
+  "rigen2024l.zip": {
+    "url": "https://www.ri.gov/election/results/2024/general_election/data/rigen2024l.zip",
+    "sha256": "a2fd599d247e1e7b5d5e0d8de1dcf43491500532f47310284df548ac9848e444"
+  },
+  "tl_2024_01_tabblock20.zip": {
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/TABBLOCK20/tl_2024_01_tabblock20.zip",
+    "sha256": "c311f6ac7afe8d88ca5fb2add42c630b43265fdf0411a51c520f08c88ed42551"
+  },
+  "tl_2024_44_tabblock20.zip": {
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/TABBLOCK20/tl_2024_44_tabblock20.zip",
+    "sha256": "a12e14f413a9acea444c2c16181166060f8a32a37a944ca6792bc0f5a337c49d"
+  },
+  "vest_pa_2020_v45.zip": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/10596699",
+    "sha256": "0ab6efd45b222ba4202ff9c8b72ced867195236e2fb63f84a87b88423b356409"
+  }
+}

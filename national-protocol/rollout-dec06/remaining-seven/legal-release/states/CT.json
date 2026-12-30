@@ -1,0 +1,22 @@
+{
+  "state": "CT",
+  "district_count": 5,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory",
+  "reference_exceptions": [
+    {
+      "plan": "cd120",
+      "district": "02",
+      "component_hashes": [
+        "2e36484aa037d2c59cae437230fbe631b61d80378779573b1e50497545e4ec0d",
+        "b5d8581ff24be9bad75df7f100efbac77a69ed0d4494ba128e6a83cb8007e708"
+      ]
+    }
+  ]
+}

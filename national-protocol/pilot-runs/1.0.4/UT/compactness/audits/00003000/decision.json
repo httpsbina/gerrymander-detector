@@ -1,0 +1,36 @@
+{
+  "chain_heads": [
+    "90b07c90d677443aa98295e5c741f1c3cd33eb7cdbcf3863f87618ae72b4e974",
+    "d51afcb535b59bc3b18e8dec51211b4ce4036c254865f331074e60efe4f0f6c7",
+    "b767869dac45b95953800ee3b77ff14f64789abcfdc8a9a1c9f62324daaafb69",
+    "6d781af57880b51b09220b1297cf0288151040138e2a7ff856036ab6b21e66f7",
+    "6f5b293c4265475f2b7156f9ebe8a7de37ff68bcda538968ba35414edae8d363",
+    "ff477b7ffb82490f57f92851fc0201efbb315cf02b099581b92f43a178c83207",
+    "a0406f79dc00853cbd9bb9967bf7cd3dccfca5ea010c8520e7534c0da769faf7",
+    "3bd8f612ec57a72436211c5ae3c202ad170ceb09d183a54a8624a31debe43ac5"
+  ],
+  "diagnostics_sha256": "1e2d2221a45ef0109c70dae6f226f8377d72dd6e697c50fc215a4188ac9ad51a",
+  "pass_count": 10,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "cd119": 0.0,
+    "cd120": 0.0
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    3370556455328107145,
+    14929722490583664166,
+    519074527900836089,
+    5378445390053913032,
+    2073973395323877801,
+    12184187036919546886,
+    16567017873787644843,
+    6295733536243373994
+  ],
+  "state": "UT",
+  "status": "running",
+  "steps": 3000,
+  "tier": "compactness"
+}

@@ -1,0 +1,10 @@
+__pycache__/
+pilot-data/
+pilot-inputs/
+pilot-runs/
+pilot-queue/
+mac-sweep/
+*.lock
+*.log
+mac-pilot-launch.json
+pilot-locations.json

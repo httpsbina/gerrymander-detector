@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "protocol.json": "74560a33206ab0abf224a70ca7a6c44d4161207285bf9354908d14bfe6f1c44e",
+    "campaign.py": "958fbb3841ab9b20bb9516a2dd6765c66291fa27b3392ca505e653bf45b47456",
+    "protocol.py": "60ab711eeb269ebc2746b0a1cb85e88b342fed2c2e1c4cef9a821f4d26387bd7",
+    "requirements.txt": "1a39523b6d11b2919813d224b1be9993f6512f4e5483384164464ec4b3f1dc85",
+    "array.sh": "32f7e9854e6c08ff3d82c7e51305672972beb5a14c4f8791164cbd83a024866e",
+    "continue_slurm.py": "f701817e6e3b6bf23313fa2364b10189be174260289e8d2b97bfb715704aae6b",
+    "slurm_plan.py": "d05399fcaf7233d4e4ffd45bb8785b3e6470b4a527783503bbf6a6ba63ad64ef"
+  }
+}

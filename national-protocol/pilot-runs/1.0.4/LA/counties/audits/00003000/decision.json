@@ -1,0 +1,36 @@
+{
+  "chain_heads": [
+    "9a6fe08482cc69f1c6d6bf75e4fbbd558804c92bd097886b34ad9a21b88e9e61",
+    "51d1494a9e27302d967b1a1e037fa6f799fa7a0b66b02d1911508f7955b9dc01",
+    "e4fe305eadc02c6f676e2548f114a43ee879f3967d69000dc41ed84fb7ec2230",
+    "98cec7f373078f3779c9d1666a6e1ee36172fede0c990f14ffc88676b737b0bf",
+    "116a06cf776431fdeed9306c4fe408801ae991a6187618f8e3330a3520ea25f4",
+    "9b6dfb04e0e4fbe84fdafe3c7f0fecfc59455fc10bd18b1dcd9b517c70d7c9b5",
+    "68f3dc37652f8dab7c0276305afecd3bc2ec6ca778b27c45c38545629d859732",
+    "e24689c3cc6186c9c66ba396b4488855591b2dc508682100f06b917e599de1d3"
+  ],
+  "diagnostics_sha256": "7b776e4512ef97526e3d5c5a337c5a07204c29ea376f21e0ac09617fc03c4275",
+  "pass_count": 2,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "cd119": 6.805850970759142e-05,
+    "cd120": 8.008146410376504e-05
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    11821424164304735658,
+    9837153434518802282,
+    668783978859702302,
+    59277746176306375,
+    4804742884817489309,
+    15669488242957171346,
+    5790461010209331505,
+    8635970611658855432
+  ],
+  "state": "LA",
+  "status": "running",
+  "steps": 3000,
+  "tier": "counties"
+}

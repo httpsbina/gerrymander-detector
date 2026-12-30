@@ -1,0 +1,34 @@
+{
+  "state": "TN",
+  "district_count": 9,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory",
+  "reference_exceptions": [
+    {
+      "plan": "cd119",
+      "district": "02",
+      "component_hashes": [
+        "04dfa53c6755184c974aba9214bb65c6011da25937fc261e25ee0a16759d955f",
+        "2b86e0c2a007653418ff7d3c5ee0fcc87f6ce5ca094ac4517a93bead576f998b",
+        "68c410bb536c97aa75fd6a848e57310d838a0562837c3ea4cc9689e07532b005",
+        "e1fb6a35f9834d427e765928799b8c9c6e8681bb4e9504cb8b62a84ee4bab1fc"
+      ]
+    },
+    {
+      "plan": "cd120",
+      "district": "02",
+      "component_hashes": [
+        "04dfa53c6755184c974aba9214bb65c6011da25937fc261e25ee0a16759d955f",
+        "2b86e0c2a007653418ff7d3c5ee0fcc87f6ce5ca094ac4517a93bead576f998b",
+        "b4aafcdd31c296a327af3fe76064037349a5ce278fcaa2ebdd9022d0cb320af2",
+        "e1fb6a35f9834d427e765928799b8c9c6e8681bb4e9504cb8b62a84ee4bab1fc"
+      ]
+    }
+  ]
+}

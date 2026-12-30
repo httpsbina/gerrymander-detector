@@ -1,0 +1,34 @@
+{
+  "chain_heads": [
+    "17b77cb35db35c327f89ebaf0e58e061f869b3f8a7d65698e0043a52b240f716",
+    "a5c9bcc49e797cc0356e2c31dad900bd973ffb70835857d5a8a84f5ea5b00c49",
+    "bfa0a6ce08f3b1262770bcc10ed5c2f97aeff1a4f5b9112767f220bb882ff18d",
+    "0f18d1b6159910e3ce89a28cdfcb6bd4d6d80a8d1a5ad2888e0ddd913cee062a",
+    "8eb49d10960732f67bb89e8c758d0afa84f320219a91ba5fc01d2f008518ed5f",
+    "d992992e9295a978d6787544fe1de3ba7349b7bdc3dd813c07d7faaa4ede8ed6",
+    "05912f42d6102f2733874f1ac4fd0e4ada6467330cf3a8dd931410d8e511649d",
+    "9c1aac0084d943472f244a9f7fd5b62b008e17f1dec3410c0f0e194267266c67"
+  ],
+  "diagnostics_sha256": "70de9075616a56a68487ab981302668c8ea220b99135903614d196c0ae9a6820",
+  "pass_count": 1,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "Court2023": 1.1942011979293454e-06,
+    "Livingston2023": 1.1942011979293454e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    13310415597004799344,
+    4781960120668364580,
+    6304884835460623917,
+    13799284047005803837,
+    11541912046089582458,
+    1277332337561478808,
+    13573566806532613154,
+    13995920374807050825
+  ],
+  "state": "AL",
+  "status": "running",
+  "steps": 4500,
+  "tier": "counties"
+}

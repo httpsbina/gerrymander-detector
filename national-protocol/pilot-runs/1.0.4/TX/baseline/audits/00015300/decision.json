@@ -1,0 +1,34 @@
+{
+  "chain_heads": [
+    "fd46780c64af23b299cba28f799336acaf19d1c12b291e2c3215be13edbbc11a",
+    "2172a2aea1d73bb04b9d5b5d57624f0cb5249ee3e3f6c6e1c7e1fc58bfea77c8",
+    "011b42bd5f596f54767f205b5d63406f05e9ab83c49623615f2b2dbe88758444",
+    "a371ff564a2dcf314102b0e1b7bf674082053dac55de931afe4eae85a8853336",
+    "872fd2661d880a1e32b7e099ce87866a0e223d6bd5fc719b620c5005a39808f7",
+    "b9084d9f3d29269240e6ddd1f3c0512d2b97a3a106c955dd720b337d63190161",
+    "ac405c248eb4e892e703f7677ffc7f1ae61bf9e11ef0061db7a34f14af042d86",
+    "03a78439959bde6a89990880ac853ea9b3c692bbe0121b413ca00a43376c833d"
+  ],
+  "diagnostics_sha256": "6421e54cdec2ba945c2df63257f6db93273ae533515e83ecc32cde321a70f769",
+  "pass_count": 2,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "PLANC2193": 1.2694924997891377e-06,
+    "PLANC2333": 1.2694924997891377e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    15028124642139386878,
+    6519078893141445043,
+    1333848675415593478,
+    2730496634347079215,
+    1133355323825220433,
+    2272069439507349731,
+    10945401583376001670,
+    14561732660487430984
+  ],
+  "state": "TX",
+  "status": "running",
+  "steps": 15300,
+  "tier": "baseline"
+}

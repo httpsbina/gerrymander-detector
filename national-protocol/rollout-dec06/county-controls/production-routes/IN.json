@@ -1,0 +1,5 @@
+{
+  "release": "surcharge-selection/reference-release",
+  "source": "dec09-decisions/residual-inputs",
+  "gate": "dec09-decisions/IN-residual-gate.json"
+}

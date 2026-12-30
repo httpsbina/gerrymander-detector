@@ -1,0 +1,18 @@
+{
+  "state": "FL",
+  "district_count": 28,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [
+    {
+      "left": "12087|000007|28|28|120879801001000",
+      "right": "12087|000007|28|28|120879721001014",
+      "evidence": "fl-ferry.json"
+    }
+  ],
+  "reference_plans": [
+    "@current",
+    "@prior_if_redrawn"
+  ],
+  "population_source": "official_congressional_inventory"
+}

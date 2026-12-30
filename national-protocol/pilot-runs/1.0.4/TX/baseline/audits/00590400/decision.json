@@ -1,0 +1,36 @@
+{
+  "chain_heads": [
+    "2b980f2d0721a9e8ea94a003d6244b9921d4de4772f894b67be135c32545abe9",
+    "88d1975c3aae8ee8a2c2528a538fae96a8e461dc94e7b19d7c0e8791a2bc96da",
+    "d3e2bbcce7d8b0d9ed798ec49121e1e84ff76540d8b027b231e9baad35660cae",
+    "3c1f2ccb90d8b51e626de8436860b0129b94fbcd8e21e576cad9ed05cc703c70",
+    "ed93cd7194732144145c103b24415e3d82a58b0ba9d990de4a619c2d0ff08338",
+    "1347852fc2ccc5a28349e0081a5d204a15ad07df8099b9ca7ff2339d48a14e5a",
+    "0f65970072c8934d0e127fc661410704c411935c2053e8713b75f18443d5e9ad",
+    "414610d11e34bd6a289867e5b0706767f9a10b488752385318dfb87c6608c3fe"
+  ],
+  "diagnostics_sha256": "1956f9c41cbc78754b8478489980c649f3b851da9c9da13fcaf1cf38669febe3",
+  "pass_count": 12,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "PLANC2193": 1.2694924997891377e-06,
+    "PLANC2333": 1.2694924997891377e-06
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    15028124642139386878,
+    6519078893141445043,
+    1333848675415593478,
+    2730496634347079215,
+    1133355323825220433,
+    2272069439507349731,
+    10945401583376001670,
+    14561732660487430984
+  ],
+  "state": "TX",
+  "status": "awaiting confirmation",
+  "steps": 590400,
+  "tier": "baseline"
+}

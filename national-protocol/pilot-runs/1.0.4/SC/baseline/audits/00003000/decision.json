@@ -1,0 +1,33 @@
+{
+  "chain_heads": [
+    "7cedbeb94aa0d0c0e2e63c8c2c6ca30a43fd2b18196d11fa61cd79c226d1640f",
+    "4f4de03c598707f4b53e60bb5c0527befd5423159bed906c3d00cfb0c6e3680a",
+    "bd38cc583d05ce86e894e5984e574d91d9d24f0e39717a755f05bce071aeabbd",
+    "fd737bc19c74953ce221b599be5989d2da5b8454eeb66607f8318e18f8185737",
+    "9b0efb36dac699df61c3efc2b21c8facfea209db932cfe8b29767f7a92145cee",
+    "3ad4d8d15c402b58389b235ffd5dd1b2f034b712631d65b17d22084b46bb0a81",
+    "ecb42f83ec9663a4fda251f0bbf62332bdc276900bfb1e9160a5ec55924057bf",
+    "d6f125a164c3d089e39812c242459690e0cf23e2135f912938464acb90cc54b6"
+  ],
+  "diagnostics_sha256": "53844cabaf96aac61da18955f0f86f9bddd08245a96c31316270814e39bc86cf",
+  "pass_count": 1,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "cd120": 7.81490399948126e-07
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    4712812470922717656,
+    15621111916616304241,
+    17246583053883443135,
+    831154631280487121,
+    634976952622326351,
+    14824636086846706773,
+    16890516545934855656,
+    6940943053519782708
+  ],
+  "state": "SC",
+  "status": "running",
+  "steps": 3000,
+  "tier": "baseline"
+}

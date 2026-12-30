@@ -1,0 +1,46 @@
+{
+  "manifests": {
+    "pilot-runs/1.0.4/TN/counties/audits/00015300/manifest.json": "be28cfa6669a55219bfa1c72c4aac126955e6300e22f989979c029882e386830"
+  },
+  "bundle_sha256": "104bb7b0595df87f83cfdd4d76fddb1cc23ffbd82957ee29c411390e439ca69d",
+  "production_proofs": {
+    "counties": "f5b1d6b221998b4a362898065f961b46fc65b7efe888180977b655ad53c4eae5"
+  },
+  "numeric_sha256": "4a3d7704b80cdd3f66c2bb251d8a01182f722c06c878021f3113c473ab899aa1",
+  "script_sha256": "4c158dae68306ae15b5b6f79d14452aef1ab1fefa37d04bade415e6eb1bb491a",
+  "results_sha256": "e1cae3395ece3ae17ac4d2dec95cc38946ad94519bb5ccd770732d44d951c4db",
+  "as_drawn_pp": {
+    "cd120": 0.2007095958546591,
+    "cd119": 0.20424522839319728
+  },
+  "unit_scores": {
+    "cd120": {
+      "pres2024.observed_seats": 0.0,
+      "pres2024.parity_seats": 6.0,
+      "pres2024.majority_threshold_pct": 47.643107754226,
+      "pres2024.max_gain_1_5pp": 4.0,
+      "pres2020.observed_seats": 0.0,
+      "pres2020.parity_seats": 6.0,
+      "pres2020.majority_threshold_pct": 47.87128766348318,
+      "pres2020.max_gain_1_5pp": 3.0,
+      "mean_distance_km": 62.22754746647937,
+      "normalized_rms_radius": 0.37499081579853444,
+      "population_silhouette": 0.14305822950859892,
+      "mean_polsby_popper": 0.20070959585465895
+    },
+    "cd119": {
+      "pres2024.observed_seats": 1.0,
+      "pres2024.parity_seats": 3.0,
+      "pres2024.majority_threshold_pct": 52.01932170161276,
+      "pres2024.max_gain_1_5pp": 3.0,
+      "pres2020.observed_seats": 1.0,
+      "pres2020.parity_seats": 3.0,
+      "pres2020.majority_threshold_pct": 52.361986754897565,
+      "pres2020.max_gain_1_5pp": 3.0,
+      "mean_distance_km": 41.14590856464589,
+      "normalized_rms_radius": 0.24040502526046253,
+      "population_silhouette": 0.2615749869932307,
+      "mean_polsby_popper": 0.2042452283931965
+    }
+  }
+}

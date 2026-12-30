@@ -1,0 +1,36 @@
+{
+  "chain_heads": [
+    "20ea4080fdf3c08327bbdd6592d19da4f1a39ed88abdda381341978683508a3d",
+    "815427aec58163b94aae550b2362c6086df3b11fbf4860d428a4d6231bb475c1",
+    "888b2b3ab757aae1eb1c5a894b7ef67dd42869de6c3e476f8bd2bfd39c27fae3",
+    "799e642582fee0404308d34368d92697e5f2c15ee0ebc40bb88e51650c1d4857",
+    "06c7203e6270746928c69ff43d230e9961ff8f12f5bf4b123cec8c58b89582ec",
+    "c4a3c32b4697d9762603938ef8472b14409a8ca9c915c00659b6dc4ff3f0145f",
+    "86197c2ad477f53b7bbc2e44c5c01e4514d0bf0a4993825bccc8deb84ef8e321",
+    "42c938462e2d6b8579c6f1cedf8ba5d16fe73a0e596d903c7b4e1d4cc2c80bed"
+  ],
+  "diagnostics_sha256": "43f3d4ad7c8422cc8f0f0b379058e2bd1ac02a1b9987159e047365712d1dfcdf",
+  "pass_count": 9,
+  "projected_stall_criteria": [],
+  "proposal_implementation_sha256": "e60f1f6c30319d530942e591137184ed21d2de480286c49b5894cd145f84151c",
+  "proposal_protocol": "1.0.5",
+  "reference_population_deviation": {
+    "C2023E": 7.663284476988608e-07,
+    "C2025E": 7.663284476988608e-07
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    3657283665767722038,
+    14791622139013961009,
+    17811684013770798205,
+    16624127903756186794,
+    8440341448492930969,
+    17289950716161452701,
+    8180453081358802621,
+    16363691203423123656
+  ],
+  "state": "NC",
+  "status": "running",
+  "steps": 116600,
+  "tier": "counties"
+}

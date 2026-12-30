@@ -1,0 +1,5 @@
+{
+  "release": "surcharge-selection/reference-release",
+  "source": "dec09-decisions/battery-gates/production-inputs",
+  "gate": "dec09-decisions/battery-gates/NY-production-gate.json"
+}

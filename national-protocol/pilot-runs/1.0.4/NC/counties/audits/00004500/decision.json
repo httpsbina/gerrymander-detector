@@ -1,0 +1,34 @@
+{
+  "chain_heads": [
+    "918eeb4064d5ec6b3aec83dc100630dcd5bab622143eabd7fb4b07fb8068cb14",
+    "5c184da3a249af5243d5810c7c78aee4b0c3f0f69b010a98f580a5be6a970b9c",
+    "aa4a13d255549e919570de778228dc76d0abcf995f4b272211c0730ed5f5ab89",
+    "79291b458e79f4caf6f3588936ddb2afe8562d552e39cb6af6e2c776d3d6af7b",
+    "bc9a9d6062aa446c921a39f8e26b4d55141a34d074a455055d6b730ab146e952",
+    "0b656635d9e1af1b37c0cf51ec3af01dfeef926f458c8a841a9d54045d6f863f",
+    "0a323ea4fdb2110f9378f034692d7311ffd37f00bc34a8767362097ef3b92a38",
+    "50532fc09105e9ac9913da6d79628cb37dc33ded02f8815115dc07fe69d9aae6"
+  ],
+  "diagnostics_sha256": "dc88c04d1b1384dd0980bec4ba4e85e7c0d17010a95f5e254a0c50cd29a33d09",
+  "pass_count": 0,
+  "projected_stall_criteria": [],
+  "reference_population_deviation": {
+    "C2023E": 7.663284476988608e-07,
+    "C2025E": 7.663284476988608e-07
+  },
+  "resume_guarantee": "validated checkpoint continuation; path equality measured separately",
+  "seeds": [
+    3657283665767722038,
+    14791622139013961009,
+    17811684013770798205,
+    16624127903756186794,
+    8440341448492930969,
+    17289950716161452701,
+    8180453081358802621,
+    16363691203423123656
+  ],
+  "state": "NC",
+  "status": "running",
+  "steps": 4500,
+  "tier": "counties"
+}

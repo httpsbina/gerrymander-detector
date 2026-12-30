@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "scope": "post-baseline feasibility",
+    "state": "TN",
+    "weight": 0.75,
+    "bundle": "104bb7b0595df87f83cfdd4d76fddb1cc23ffbd82957ee29c411390e439ca69d",
+    "release": "526fc829dcf669af2c5dcbc7fc4f660547932defff355e6ba549ca6da86b0026",
+    "runner": "7fe7bb0d1cbf4562bb6e58b3b0045a28806d867e981a39012bb62918677b4820"
+  },
+  "retained": 20000,
+  "floor": 0.2007095958546591,
+  "cap": 12,
+  "tiers": {
+    "compactness": {
+      "hits": 19617,
+      "share": 0.98085,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "counties": {
+      "hits": 18906,
+      "share": 0.9453,
+      "status": "qualified",
+      "source_chains": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  }
+}

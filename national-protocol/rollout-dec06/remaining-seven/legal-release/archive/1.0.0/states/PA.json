@@ -1,0 +1,16 @@
+{
+  "state": "PA",
+  "district_count": 17,
+  "units": "units.gpkg",
+  "county_column": "county",
+  "manual_edges": [
+    {
+      "left": "091:001123:1|0",
+      "right": "091:001123:1|1",
+      "evidence": "PEAK/pennsylvania-pilot-20261201/validated-topology/report.json"
+    }
+  ],
+  "reference_plans": [
+    "Carter"
+  ]
+}
